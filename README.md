@@ -10,21 +10,34 @@ finite SG3-core / four-SG2-face oscillator model.
 
 ## License and patent status
 
-- **License:** [Business Source License 1.1](LICENSE), Licensor RFT-SIRM. Copying, modification, redistribution and non-production use are permitted. Production use requires a commercial license from the Licensor (Additional Use Grant: None). On the Change Date, 2030-12-04, the Licensed Work converts to GPL-2.0-or-later. The full [`LICENSE`](LICENSE) text contains the binding terms.
-- **Patent status:** no patent application has been filed and no patent has been granted. [`PATENT.md`](PATENT.md) and [`PATENT-STATUS-ADDENDUM.md`](PATENT-STATUS-ADDENDUM.md) are a preliminary invention disclosure and drafting record. They are not a patent, a patent application, a legal opinion, or a determination that the subject matter is patentable.
+- **License:** [Business Source License 1.1](LICENSE), Licensor RFT-SIRM. Copying, modification, redistribution and non-production use are permitted. Production use requires a commercial license from the Licensor (Additional Use Grant: None). On the Change Date, 2030-12-04, the Licensed Work converts to GPL-2.0-or-later. The full [[`LICENSE`](LICENSE) text contains the binding terms.
+- **Patent status:** no patent application has been filed and no patent has been granted. [[`PATENT.md`](PATENT.md) and [[`PATENT-STATUS-ADDENDUM.md`](PATENT-STATUS-ADDENDUM.md) are a preliminary invention disclosure and drafting record. They are not a patent, a patent application, a legal opinion, or a determination that the subject matter is patentable.
 - **Authorship and dating:** the mathematical results, models, scripts and figures in this repository are the work of RFT-SIRM. The git history records when each part was published. All rights not granted by the license are reserved.
 - **Scope:** computational model and mathematical bridge only. No fabricated specimen, strength claim or fabrication-ready geometry is claimed.
 
 ## Read this first
 
-1. [`docs/01-THEOREM-TO-PHI.md`](docs/01-THEOREM-TO-PHI.md) — exact source-to-source mathematical map.
-2. [`docs/02-OPERATOR-CONVENTIONS.md`](docs/02-OPERATOR-CONVENTIONS.md) — sign conventions, block types, proof boundaries.
-3. [`docs/03-MATERIAL-ARCHITECTURE.md`](docs/03-MATERIAL-ARCHITECTURE.md) — finite coupled model and what its outputs do/do not mean.
-4. [`results/verification_summary.json`](results/verification_summary.json) — exact and numerical run results.
-5. [`RUN-MANIFEST.md`](RUN-MANIFEST.md) — source SHAs, verification counts, limitations and reproduction commands.
-6. [`tests/`](tests/) — reproducibility and regression tests.
+1. [[`docs/01-THEOREM-TO-PHI.md`](docs/01-THEOREM-TO-PHI.md) — exact source-to-source mathematical map.
+2. [[`docs/02-OPERATOR-CONVENTIONS.md`](docs/02-OPERATOR-CONVENTIONS.md) — sign conventions, block types, proof boundaries.
+3. [[`docs/03-MATERIAL-ARCHITECTURE.md`](docs/03-MATERIAL-ARCHITECTURE.md) — finite coupled model and what its outputs do/do not mean.
+4. [[`results/verification_summary.json`](results/verification_summary.json) — exact and numerical run results.
+5. [[`RUN-MANIFEST.md`](RUN-MANIFEST.md) — source SHAs, verification counts, limitations and reproduction commands.
+6. [[`tests/`](tests/) — reproducibility and regression tests.
 7. `python3 scripts/verify_package.py` — quick package-integrity audit.
 8. `scripts/publish_pr.sh` — Terminal-only publishing workflow, including PR checks and merge gate.
+
+## Related sandbox: E-SG3 / Phi hybrid
+
+A separate reduced-order research package lives in [[`hybrid/`](hybrid/).
+
+It couples a level-1 E-SG3 tetrahedral core with four SG2 Phi resonator panels through graded buffer connectors. The package is self-contained: it records frozen upstream SHAs, does **not** modify this repository’s core model, and does not claim a fabricated material or impact-protection performance.
+
+Key entry points:
+
+- [[`hybrid/README.md`](hybrid/README.md) — overview, selected scenario (phase code `1122`), and evidence boundary
+- [[`hybrid/docs/HYBRID_MODEL.md`](hybrid/docs/HYBRID_MODEL.md) — topology and DOF definition
+- [[`hybrid/docs/RESULTS.md`](hybrid/docs/RESULTS.md) — numerical results and limitations
+- [[`hybrid/docs/UPSTREAM_PROVENANCE.md`](hybrid/docs/UPSTREAM_PROVENANCE.md) — exact source revisions used
 
 ## Main findings
 

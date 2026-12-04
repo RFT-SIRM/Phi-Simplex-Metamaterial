@@ -1,0 +1,94 @@
+{
+  "scope": "lossless 1-D longitudinal transfer-matrix screen of the geometry-derived stepped buffer; not a 3-D transient/shock calculation",
+  "material_scenario": {
+    "E_parent_GPa": 300.0,
+    "nu_parent": 0.2,
+    "rho_parent_kg_m3": 4950.0,
+    "longitudinal_speed_m_s": 8206.099398622182,
+    "status": "hypothetical parent-material scenario inherited from E-SG3 HEC example; not measured E-SG3 properties"
+  },
+  "geometry": {
+    "core_edge_um": 3.1746031746031744,
+    "total_buffer_length_um": 1.5873015873015872,
+    "stage_count": 8,
+    "stage_length_nm": 198.4126984126984,
+    "core_radius_nm": 150.0,
+    "panel_radius_nm": 75.0,
+    "stage_radii_nm": [
+      150.0,
+      135.8585496395861,
+      123.05030340114561,
+      111.44957168527112,
+      100.94251444742676,
+      91.42602406533575,
+      82.80671352553588,
+      75.0
+    ],
+    "area_impedance_ratio_core_to_panel": 4.0,
+    "dimensionless_frequency_q_equals_1_hz": 5169842621.131974
+  },
+  "abrupt_interface_reflection_energy_fraction": 0.36,
+  "anchor_results": [
+    {
+      "frequency_hz": 15639408.667,
+      "phase_per_stage_rad": 0.002375925873154422,
+      "reflection_energy_fraction": 0.3599797748448131,
+      "transmission_energy_fraction": 0.6400202251551871,
+      "abrupt_step_reflection_fraction": 0.36,
+      "relative_reflection_reduction_percent": 0.005618098663029425,
+      "energy_balance_error": 2.220446049250313e-16
+    },
+    {
+      "frequency_hz": 50429327.42,
+      "phase_per_stage_rad": 0.007661181207942519,
+      "reflection_energy_fraction": 0.35978971719970076,
+      "transmission_energy_fraction": 0.6402102828002991,
+      "abrupt_step_reflection_fraction": 0.36,
+      "relative_reflection_reduction_percent": 0.05841188897200977,
+      "energy_balance_error": 1.1102230246251565e-16
+    },
+    {
+      "frequency_hz": 70635058.806,
+      "phase_per_stage_rad": 0.010730819006160798,
+      "reflection_energy_fraction": 0.3595874626440117,
+      "transmission_energy_fraction": 0.6404125373559882,
+      "abrupt_step_reflection_fraction": 0.36,
+      "relative_reflection_reduction_percent": 0.11459370999674645,
+      "energy_balance_error": 0.0
+    },
+    {
+      "frequency_hz": 100000000.0,
+      "phase_per_stage_rad": 0.01519191629136052,
+      "reflection_energy_fraction": 0.3591732155314174,
+      "transmission_energy_fraction": 0.6408267844685828,
+      "abrupt_step_reflection_fraction": 0.36,
+      "relative_reflection_reduction_percent": 0.22966235238405242,
+      "energy_balance_error": 2.220446049250313e-16
+    },
+    {
+      "frequency_hz": 180000000.0,
+      "phase_per_stage_rad": 0.027345449324448937,
+      "reflection_energy_fraction": 0.35732207063121835,
+      "transmission_energy_fraction": 0.6426779293687812,
+      "abrupt_step_reflection_fraction": 0.36,
+      "relative_reflection_reduction_percent": 0.7438692691060123,
+      "energy_balance_error": 4.440892098500626e-16
+    },
+    {
+      "frequency_hz": 5169842621.131974,
+      "phase_per_stage_rad": 0.7853981633974483,
+      "reflection_energy_fraction": 0.010507017041854983,
+      "transmission_energy_fraction": 0.9894929829581448,
+      "abrupt_step_reflection_fraction": 0.36,
+      "relative_reflection_reduction_percent": 97.08138415504028,
+      "energy_balance_error": 2.220446049250313e-16
+    }
+  ],
+  "max_lossless_energy_balance_error": 1.2212453270876722e-15,
+  "interpretation": [
+    "The 8 stages are assigned the actual geometric radii used in the hybrid CAD model.",
+    "At the 15\u2013100 MHz resonator band the total buffer thickness is deeply sub-wavelength, so its 8-step grading barely changes reflection.",
+    "Near q=1 the grading reduces reflection strongly, but the model is lossless: the energy is transmitted, not absorbed.",
+    "A real hybrid requires 3-D elastodynamic modelling with mode conversion, junctions, damping and damage before shock-protection claims."
+  ]
+}

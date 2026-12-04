@@ -1,0 +1,277 @@
+{
+  "scope": "modal participation screening based on assembled reduced-order K/M matrices",
+  "cases": [
+    {
+      "mode": 1,
+      "frequency_MHz": 15.514229433372773,
+      "mass_row_partition_fraction": {
+        "core": 0.2341466959506877,
+        "panels": 0.5108666929913038,
+        "buffer": 0.2341525877289915,
+        "Phi_relative_resonators": 0.02083402332901699
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.23414669594984033,
+        "panels": 0.5108666929917873,
+        "buffer": 0.23415258772939937,
+        "Phi_relative_resonators": 0.020834023328973033
+      },
+      "modal_lambda": 9502112243811392.0
+    },
+    {
+      "mode": 2,
+      "frequency_MHz": 15.525310169093283,
+      "mass_row_partition_fraction": {
+        "core": 0.235466909243635,
+        "panels": 0.5124999143044868,
+        "buffer": 0.2354631156360583,
+        "Phi_relative_resonators": 0.01657006081581998
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.2354669092441066,
+        "panels": 0.512499914304232,
+        "buffer": 0.2354631156358596,
+        "Phi_relative_resonators": 0.016570060815801858
+      },
+      "modal_lambda": 9515690487683288.0
+    },
+    {
+      "mode": 3,
+      "frequency_MHz": 17.954773041707853,
+      "mass_row_partition_fraction": {
+        "core": 0.08940922737525413,
+        "panels": 0.36797881592781795,
+        "buffer": 0.14501145120263653,
+        "Phi_relative_resonators": 0.3976005054942914
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.08940922737492175,
+        "panels": 0.3679788159284634,
+        "buffer": 0.14501145120234782,
+        "Phi_relative_resonators": 0.39760050549426706
+      },
+      "modal_lambda": 1.2726810461165312e+16
+    },
+    {
+      "mode": 4,
+      "frequency_MHz": 18.40501853416387,
+      "mass_row_partition_fraction": {
+        "core": 0.00011447320159645616,
+        "panels": 0.009025480467535298,
+        "buffer": 0.00011911969052162117,
+        "Phi_relative_resonators": 0.9907409266403466
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.00011447320161141417,
+        "panels": 0.009025480467532484,
+        "buffer": 0.00011911969050303672,
+        "Phi_relative_resonators": 0.9907409266403531
+      },
+      "modal_lambda": 1.3373105013801624e+16
+    },
+    {
+      "mode": 5,
+      "frequency_MHz": 18.42142327708162,
+      "mass_row_partition_fraction": {
+        "core": 0.0003436582885191275,
+        "panels": 0.007821718915572413,
+        "buffer": 0.000552993936629367,
+        "Phi_relative_resonators": 0.9912816288592792
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.00034365828852795743,
+        "panels": 0.007821718915566617,
+        "buffer": 0.0005529939366296146,
+        "Phi_relative_resonators": 0.9912816288592758
+      },
+      "modal_lambda": 1.339695504352972e+16
+    },
+    {
+      "mode": 6,
+      "frequency_MHz": 18.455175397797465,
+      "mass_row_partition_fraction": {
+        "core": 0.0015184381477585083,
+        "panels": 0.006451853974834823,
+        "buffer": 0.0015147105877613234,
+        "Phi_relative_resonators": 0.9905149972896454
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.0015184381478057412,
+        "panels": 0.006451853974765633,
+        "buffer": 0.0015147105877990185,
+        "Phi_relative_resonators": 0.9905149972896297
+      },
+      "modal_lambda": 1.34460923854091e+16
+    },
+    {
+      "mode": 7,
+      "frequency_MHz": 18.57525979082397,
+      "mass_row_partition_fraction": {
+        "core": 0.012116207969991487,
+        "panels": 0.044971653072571026,
+        "buffer": 0.019508286525405327,
+        "Phi_relative_resonators": 0.9234038524320322
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.012116207970253473,
+        "panels": 0.044971653072199434,
+        "buffer": 0.019508286525495352,
+        "Phi_relative_resonators": 0.9234038524320518
+      },
+      "modal_lambda": 1.3621644117960112e+16
+    },
+    {
+      "mode": 8,
+      "frequency_MHz": 18.60701022932064,
+      "mass_row_partition_fraction": {
+        "core": 0.0026899869516861996,
+        "panels": 0.015913653447670276,
+        "buffer": 0.004344752020710034,
+        "Phi_relative_resonators": 0.9770516075799336
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.0026899869517469977,
+        "panels": 0.015913653447525555,
+        "buffer": 0.004344752020774445,
+        "Phi_relative_resonators": 0.9770516075799529
+      },
+      "modal_lambda": 1.3668250497198968e+16
+    },
+    {
+      "mode": 9,
+      "frequency_MHz": 18.620981074812658,
+      "mass_row_partition_fraction": {
+        "core": 0.0019004766471699412,
+        "panels": 0.008740169081121251,
+        "buffer": 0.0021829277925918007,
+        "Phi_relative_resonators": 0.9871764264791171
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.0019004766473175688,
+        "panels": 0.008740169081114035,
+        "buffer": 0.0021829277924567524,
+        "Phi_relative_resonators": 0.9871764264791116
+      },
+      "modal_lambda": 1.3688783479376686e+16
+    },
+    {
+      "mode": 10,
+      "frequency_MHz": 18.65441762725086,
+      "mass_row_partition_fraction": {
+        "core": 0.0001692192578869361,
+        "panels": 0.0008923864744313927,
+        "buffer": 0.00017483982080924795,
+        "Phi_relative_resonators": 0.9987635544468725
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.00016921925785580978,
+        "panels": 0.0008923864744260756,
+        "buffer": 0.00017483982085282862,
+        "Phi_relative_resonators": 0.9987635544468653
+      },
+      "modal_lambda": 1.3737987832446862e+16
+    },
+    {
+      "mode": 11,
+      "frequency_MHz": 18.692142560010737,
+      "mass_row_partition_fraction": {
+        "core": 0.006200717202691238,
+        "panels": 0.021238165828100605,
+        "buffer": 0.009624029373316346,
+        "Phi_relative_resonators": 0.9629370875958917
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.006200717202671808,
+        "panels": 0.021238165828278,
+        "buffer": 0.009624029373176643,
+        "Phi_relative_resonators": 0.9629370875958736
+      },
+      "modal_lambda": 1.3793608835724938e+16
+    },
+    {
+      "mode": 12,
+      "frequency_MHz": 18.794359754909948,
+      "mass_row_partition_fraction": {
+        "core": 6.294610932706775e-05,
+        "panels": 0.004127085755582074,
+        "buffer": 6.797502173244782e-05,
+        "Phi_relative_resonators": 0.9957419931133584
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 6.294610932766377e-05,
+        "panels": 0.004127085755586397,
+        "buffer": 6.797502171614993e-05,
+        "Phi_relative_resonators": 0.9957419931133697
+      },
+      "modal_lambda": 1.39448808590262e+16
+    },
+    {
+      "mode": 13,
+      "frequency_MHz": 18.802502977804,
+      "mass_row_partition_fraction": {
+        "core": 0.00032712095421038754,
+        "panels": 0.0037294286071523812,
+        "buffer": 0.0003407780050195058,
+        "Phi_relative_resonators": 0.9956026724336178
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.00032712095418595597,
+        "panels": 0.003729428607114776,
+        "buffer": 0.0003407780050815898,
+        "Phi_relative_resonators": 0.9956026724336177
+      },
+      "modal_lambda": 1.3956967556885174e+16
+    },
+    {
+      "mode": 14,
+      "frequency_MHz": 18.81315279945551,
+      "mass_row_partition_fraction": {
+        "core": 0.0007887363040674416,
+        "panels": 0.0030882628423265987,
+        "buffer": 0.0007920959031873353,
+        "Phi_relative_resonators": 0.9953309049504186
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.0007887363039856987,
+        "panels": 0.0030882628423619116,
+        "buffer": 0.0007920959032254235,
+        "Phi_relative_resonators": 0.995330904950427
+      },
+      "modal_lambda": 1.397278261197756e+16
+    },
+    {
+      "mode": 15,
+      "frequency_MHz": 18.981405568093415,
+      "mass_row_partition_fraction": {
+        "core": 0.04306377061737917,
+        "panels": 0.14589566652277985,
+        "buffer": 0.06989727287994496,
+        "Phi_relative_resonators": 0.7411432899798961
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.04306377061730401,
+        "panels": 0.14589566652280334,
+        "buffer": 0.06989727287992224,
+        "Phi_relative_resonators": 0.7411432899799705
+      },
+      "modal_lambda": 1.4223827412529216e+16
+    },
+    {
+      "mode": 16,
+      "frequency_MHz": 28.94769846574696,
+      "mass_row_partition_fraction": {
+        "core": 0.00016303326009235015,
+        "panels": 0.013184393437596045,
+        "buffer": 0.00023875527422948596,
+        "Phi_relative_resonators": 0.9864138180280821
+      },
+      "stiffness_row_partition_fraction": {
+        "core": 0.000163037293607132,
+        "panels": 0.013184390006252239,
+        "buffer": 0.0002387608420572995,
+        "Phi_relative_resonators": 0.9864138118580833
+      },
+      "modal_lambda": 3.308169985150696e+16
+    }
+  ]
+}

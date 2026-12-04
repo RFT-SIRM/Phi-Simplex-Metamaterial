@@ -1,0 +1,13 @@
+{
+  "core_volume": 0.023523545428227814,
+  "panel_union_volume": 0.03032135900904781,
+  "buffer_sum_cylinder_volume": 0.023274130604472327,
+  "hybrid_union_volume": 0.07560307590914556,
+  "core_solid_valid": true,
+  "panel_union_valid": true,
+  "hybrid_union_valid": true,
+  "hybrid_solid_count": 1,
+  "tetra_volume": 0.11785113019775793,
+  "edge_unit": 1.0,
+  "edge_unit_interpretation": "CAD coordinate length in millimetres when exported as STEP/STL"
+}

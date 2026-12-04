@@ -1,0 +1,293 @@
+{
+  "title": "E-SG3 / Phi-SG2 hybrid resonator-buffered nanolattice \u2014 sandbox research screen",
+  "status": "reduced-order coupled model; no fabricated sample, no validated material properties and no impact/shock qualification",
+  "upstream_sources": {
+    "E-SG3_Nanomaterial": {
+      "repository": "https://github.com/RFT-SIRM/Evgeny-SG3-Nanomaterial",
+      "commit": "5b68d80e6dd4647d653d1a4e75f8f0dd702620fa"
+    },
+    "Phi_Simplex_Metamaterial": {
+      "repository": "https://github.com/RFT-SIRM/Phi-Simplex-Metamaterial",
+      "commit": "e3a9db9e06d8b2886b9f5f27b7f122331f5deaa9"
+    },
+    "source_repositories_modified": false
+  },
+  "architecture": {
+    "core": "E-SG3-T level 1; 10 nodes, 24 members; alpha=0.09450",
+    "panels": "four SG2 level-1 face panels; 6 nodes and 9 members per panel",
+    "buffers": "12 connector paths, three per face, eight stepped segments per path (96 segments total)",
+    "Phi": "separate four-real-DOF relative resonator subsystem at each panel node; Q+=D+A_U applied to relative coordinates only",
+    "panel_phase_code": "1122",
+    "SU2_rotation_theta_rad": 3.141592653589793
+  },
+  "physical_scenario": {
+    "core_edge_um": 3.1746031746031744,
+    "parent_E_GPa": 300.0,
+    "parent_Poisson_ratio": 0.2,
+    "parent_density_g_cm3": 4.95,
+    "material_provenance": "hypothetical HEC parent-material scenario copied from upstream E-SG3 screening; not measured E-SG3 constituent data",
+    "core_member_diameter_nm": 300.0,
+    "panel_member_diameter_nm": 150.0,
+    "buffer_length_um": 1.5873015873015872,
+    "buffer_stages": 8,
+    "buffer_segment_length_nm": 198.4126984126984,
+    "buffer_radius_endpoints_nm": [
+      150.0,
+      75.0
+    ],
+    "Phi_relative_resonator_mass_fraction_of_panel_mass": 0.2,
+    "Phi_stiffness_scale": 0.0003,
+    "Phi_stiffness_scale_status": "tuned dimensionless-to-SI reduced-order parameter; no physical flexure/resonator CAD has yet derived or calibrated it",
+    "assumed_modal_damping_ratios": [
+      0.01,
+      0.02,
+      0.05
+    ]
+  },
+  "geometry_and_mass": {
+    "core_CAD_relative_density": 0.19960390187819632,
+    "hybrid_material_volume_over_original_core_tetra_reference": 0.6415133718470175,
+    "hybrid_volume_ratio_warning": "The four panels stand outside the original tetrahedron. This ratio is not a relative density of the hybrid outer envelope.",
+    "hybrid_mass_pg": 11.97254435848257,
+    "core_mass_pg": 3.7264989303573266,
+    "four_panel_mass_pg": 4.7990066003484335,
+    "buffer_mass_pg": 3.44703882777681,
+    "mass_percent": {
+      "core": 31.125371673541512,
+      "panels": 40.083431363094746,
+      "buffer": 28.79119696336373
+    },
+    "equal_mass_uniform_core_alpha": 0.19808355712890624,
+    "equal_mass_uniform_core_CAD_volume_ratio_to_core_tetra": 0.6415093347402626,
+    "equal_mass_core_comparison_warning": "The equal-mass E-SG3 control has the original core tetrahedron envelope and thicker struts. The hybrid panels project outside that envelope; it is equal-mass but not equal-envelope.",
+    "hybrid_dofs": 804,
+    "mechanical_only_dofs": 708,
+    "core_structural_dofs": 60,
+    "four_panel_structural_dofs": 144,
+    "buffer_internal_structural_dofs": 504,
+    "Phi_relative_dofs": 96,
+    "bounding_box_um": {
+      "x": 5.917022657063368,
+      "y": 5.1444393437633265,
+      "z": 4.900116385956572
+    }
+  },
+  "static_stiffness_screen": {
+    "finite_cell_Ex_GPa": {
+      "core_20pct": 19.165447230568315,
+      "mechanical_only_shell_buffer": 19.320132430042193,
+      "hybrid_Phi": 19.320132430042193,
+      "equal_mass_uniform_core_same_core_envelope": 100.09324373352796
+    },
+    "hybrid_vs_20pct_core_percent": 0.8071045648606612,
+    "hybrid_vs_equal_mass_uniform_core_percent": -80.69786560072228,
+    "interpretation": "Finite-cell affine-corner apparent Ex normalized by original core tetrahedron volume. Not periodic homogenization; no solid-node FEM. Phi relative modes relax statically and add no zero-frequency stiffness in this model."
+  },
+  "dynamic_transfer_screen": {
+    "observable": "normal displacement at the opposite core apex divided by a 1 N harmonic normal force applied at one panel corner",
+    "reference_for_Phi_increment": "same mechanical core + SG2 panels + Timoshenko buffers, same geometry and total mass, but no Phi relative resonator DOFs",
+    "frequency_grid_MHz": [
+      8.0,
+      180.0
+    ],
+    "damping_scenario": 0.02,
+    "Phi_increment_full_band_dB": {
+      "median_dB": -0.004882167023598746,
+      "p10_dB": -3.5070787642283023,
+      "p90_dB": 2.3441780126200746,
+      "max_dB": 19.01051002684334,
+      "min_dB": -17.405185185732492,
+      "best_frequency_MHz": 77.59214724555152,
+      "points_ge_3dB": 19
+    },
+    "principal_3dB_band_at_2pct": {
+      "start_MHz": 72.19266579832568,
+      "end_MHz": 83.39547026832439,
+      "width_MHz": 11.202804469998718,
+      "min_dB": 5.202410043605936,
+      "mean_dB": 13.07848848671122
+    },
+    "damping_robust_bands": [
+      {
+        "zeta": 0.01,
+        "start_MHz": 72.16574470698463,
+        "end_MHz": 83.7287130457557,
+        "width_MHz": 11.562968338771075,
+        "min_dB": 4.3371049587618655,
+        "mean_dB": 15.71459109727574,
+        "median_dB": -0.006195698274645557,
+        "p10_dB": -5.621916134799014
+      },
+      {
+        "zeta": 0.02,
+        "start_MHz": 71.63148121746076,
+        "end_MHz": 83.7287130457557,
+        "width_MHz": 12.097231828294932,
+        "min_dB": 3.400608194302648,
+        "mean_dB": 12.641616729892432,
+        "median_dB": -0.0046284605604331045,
+        "p10_dB": -3.423999584577099
+      },
+      {
+        "zeta": 0.05,
+        "start_MHz": 71.10117303217989,
+        "end_MHz": 85.6161932031576,
+        "width_MHz": 14.515020170977698,
+        "min_dB": 3.062926720893872,
+        "mean_dB": 7.384369977610921,
+        "median_dB": -0.0008667062593122276,
+        "p10_dB": -3.3361264348640502
+      }
+    ],
+    "common_at_least_3dB_band_across_1_to_5pct_MHz": [
+      72.16574470698463,
+      83.7287130457557
+    ],
+    "interpretation": "Frequency-selective reduction of transfer displacement in a linear reduced-order harmonic model. Some frequencies amplify; median full-band change is approximately zero. Not transient impact energy absorption."
+  },
+  "phase_search": {
+    "codes_tested": 81,
+    "selection_rule": "maximize 10th percentile Phi-vs-mechanical-only dB over 70\u201395 MHz; tie-break by mean",
+    "selected_code": {
+      "phase_code": "1122",
+      "mean_increment_dB": 5.72910099587611,
+      "median_increment_dB": 4.303310115650059,
+      "minimum_increment_dB": -4.007517175029528,
+      "p10_increment_dB": -3.6891374064970157,
+      "maximum_increment_dB": 19.093768955585976,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 19,
+      "robust_XYZ_vs_commonZ": {
+        "median_dB_commonZ_over_XYZ": 0.18898610917683534,
+        "mean_abs_dB": 0.5249355406037474,
+        "p10_dB": -0.7303101419411883,
+        "p90_dB": 1.0065543314026093,
+        "max_abs_dB": 1.0824024463024957
+      }
+    },
+    "best_mean_code": {
+      "phase_code": "0202",
+      "mean_increment_dB": 5.801132589576277,
+      "median_increment_dB": 5.106885691261502,
+      "minimum_increment_dB": -4.19826355783193,
+      "p10_increment_dB": -3.863856221096839,
+      "maximum_increment_dB": 18.560025608586244,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 21,
+      "mean_XYZ_vs_commonZ": {
+        "median_dB_commonZ_over_XYZ": 0.17865745006314027,
+        "mean_abs_dB": 0.5682610385851057,
+        "p10_dB": -0.7746237419573254,
+        "p90_dB": 0.9840792315029283,
+        "max_abs_dB": 1.5268205756884121
+      },
+      "default_XYZ_vs_commonZ": {
+        "median_dB_commonZ_over_XYZ": 0.17865744989002147,
+        "mean_abs_dB": 0.5682610384688058,
+        "p10_dB": -0.7746237418009384,
+        "p90_dB": 0.9840792313461759,
+        "max_abs_dB": 1.5268205757489581
+      }
+    },
+    "selected_XYZ_vs_commonZ": {
+      "median_dB_commonZ_over_XYZ": 0.18898610917683534,
+      "mean_abs_dB": 0.5249355406037474,
+      "p10_dB": -0.7303101419411883,
+      "p90_dB": 1.0065543314026093,
+      "max_abs_dB": 1.0824024463024957
+    },
+    "interpretation": "Changing SU(2) axis assignment has a modest effect on this specific load path; the main attenuation effect comes from adding tuned relative resonator DOFs, not a broad chiral advantage."
+  },
+  "graded_buffer_acoustics": {
+    "model": "lossless one-dimensional longitudinal rod transfer-matrix screen using the eight geometric radii; no 3-D mode conversion or material loss",
+    "q_equals_1_frequency_MHz": 5169.842621131974,
+    "abrupt_reflection_energy_fraction": 0.36,
+    "anchors": [
+      {
+        "frequency_MHz": 15.639408667,
+        "graded_reflection_fraction": 0.3599797748448131,
+        "reflection_reduction_percent": 0.005618098663029425,
+        "transmission_fraction": 0.6400202251551871
+      },
+      {
+        "frequency_MHz": 50.42932742,
+        "graded_reflection_fraction": 0.35978971719970076,
+        "reflection_reduction_percent": 0.05841188897200977,
+        "transmission_fraction": 0.6402102828002991
+      },
+      {
+        "frequency_MHz": 70.63505880599999,
+        "graded_reflection_fraction": 0.3595874626440117,
+        "reflection_reduction_percent": 0.11459370999674645,
+        "transmission_fraction": 0.6404125373559882
+      },
+      {
+        "frequency_MHz": 100.0,
+        "graded_reflection_fraction": 0.3591732155314174,
+        "reflection_reduction_percent": 0.22966235238405242,
+        "transmission_fraction": 0.6408267844685828
+      },
+      {
+        "frequency_MHz": 180.0,
+        "graded_reflection_fraction": 0.35732207063121835,
+        "reflection_reduction_percent": 0.7438692691060123,
+        "transmission_fraction": 0.6426779293687812
+      },
+      {
+        "frequency_MHz": 5169.842621131974,
+        "graded_reflection_fraction": 0.010507017041854983,
+        "reflection_reduction_percent": 97.08138415504028,
+        "transmission_fraction": 0.9894929829581448
+      }
+    ],
+    "interpretation": "At the 15\u2013100 MHz resonator band the 1.587 \u00b5m buffer is deeply sub-wavelength and barely changes reflection. Near 5.17 GHz it reduces reflection strongly, but the lossless model transmits rather than absorbs that energy."
+  },
+  "cad_export": {
+    "STEP_file": "cad/e_sg3_phi_hybrid_core_edge_3p1746um.step",
+    "single_valid_BREP_solid": true,
+    "STEP_roundtrip_relative_volume_error": 0.00010332512927637463,
+    "STL_file": "cad/e_sg3_phi_hybrid_core_edge_3p1746um.stl",
+    "STL_watertight": false,
+    "STL_disposition": "visualization only; not a printable/manufacturing mesh because current tessellation is non-watertight"
+  },
+  "numerical_evidence": {
+    "71_source_Phi_regression_cases": true,
+    "hybrid_model_matrix_symmetry_residual": 8.269160452166043e-11,
+    "hybrid_mass_matrix_symmetry_residual": 6.1506054201215874e-33,
+    "mass_matrix_cholesky_passed": true,
+    "Phi_Qplus_eigenvalue_ranges": [
+      {
+        "face": 0,
+        "Qplus_min_eigenvalue": 0.5155757128699778,
+        "Qplus_max_eigenvalue": 6.324301346859516
+      },
+      {
+        "face": 1,
+        "Qplus_min_eigenvalue": 0.5155757128699778,
+        "Qplus_max_eigenvalue": 6.324301346859516
+      },
+      {
+        "face": 2,
+        "Qplus_min_eigenvalue": 0.5155757128699773,
+        "Qplus_max_eigenvalue": 6.3243013468595155
+      },
+      {
+        "face": 3,
+        "Qplus_min_eigenvalue": 0.5155757128699773,
+        "Qplus_max_eigenvalue": 6.3243013468595155
+      }
+    ],
+    "phase_code_cases": 81,
+    "modal_cases": 16,
+    "lossless_buffer_energy_balance_error": 1.2212453270876722e-15
+  },
+  "open_validation_gates": [
+    "Derive a manufacturable physical design for each four-real-coordinate Phi resonator and calibrate its mass/stiffness scale.",
+    "Replace short Timoshenko buffer beams with converged 3-D solid elements; current segment length/radius ratio is only about 1.32\u20132.65.",
+    "Validate E-SG3 core and face-panel node junctions with solid/beam-to-solid submodels, stress concentrations and local buckling.",
+    "Derive effective anisotropic stiffness, density and wave speeds from the actual hybrid geometry; current parent E, nu and density are scenario inputs.",
+    "Replace assumed modal damping with measured damping; include viscoelastic, plastic, frictional and cohesive damage/delamination models as appropriate.",
+    "Run transient pulse/shock simulations and physical tests before any impact-protection, SEA, absorption or strength claim.",
+    "Build a fair benchmark with equal total mass AND equal external envelope, identical load locations and boundary conditions."
+  ]
+}

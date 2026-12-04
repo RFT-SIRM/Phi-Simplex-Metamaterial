@@ -1,0 +1,33 @@
+{
+  "core_volume": 7.528280667388538e-10,
+  "panel_union_volume": 9.694962828986733e-10,
+  "buffer_sum_cylinder_volume": 7.446321884916785e-10,
+  "hybrid_union_volume": 2.4186958299964785e-09,
+  "core_solid_valid": true,
+  "panel_union_valid": true,
+  "hybrid_union_valid": true,
+  "hybrid_solid_count": 1,
+  "tetra_volume": 3.770527307194502e-09,
+  "edge_unit": 0.0031746031746031746,
+  "edge_unit_interpretation": "CAD coordinate length in millimetres when exported as STEP/STL",
+  "cad_export": {
+    "step_file": "e_sg3_phi_hybrid_core_edge_3p1746um.step",
+    "stl_file": "e_sg3_phi_hybrid_core_edge_3p1746um.stl",
+    "step_bytes": 1280061,
+    "stl_bytes": 8336884,
+    "step_roundtrip_relative_volume_error": 0.00010332512927637463,
+    "stl_mesh_relative_volume_error": 0.0007605199480325319,
+    "stl_watertight": false,
+    "stl_vertices": 83435,
+    "stl_faces": 166736,
+    "step_reimport_valid": true,
+    "stl_status": "non-watertight tessellation; visualization only, not for manufacturing or printing"
+  },
+  "hybrid_bounding_box": {
+    "x_length": 0.005917022657063368,
+    "y_length": 0.005144439343763327,
+    "z_length": 0.004900116385956572,
+    "bounding_box_volume": 1.4915838712025445e-07,
+    "material_fraction_of_axis_aligned_bounding_box": 0.016215620701546456
+  }
+}

@@ -1,0 +1,1068 @@
+{
+  "scope": "finite enumeration of 81 four-panel phase codes in the reduced-order hybrid, target band 70\u201395 MHz, 2% modal-damping scenario",
+  "theta_rad": 3.141592653589793,
+  "phi_stiffness_scale": 0.0003,
+  "resonator_mass_fraction": 0.2,
+  "mechanical_only_reference": "same core/panel/graded-buffer mass and geometry, with no relative Phi resonator subsystem",
+  "target_band_MHz": [
+    70,
+    95
+  ],
+  "best_robust": {
+    "phase_code": "1122",
+    "mean_increment_dB": 5.72910099587611,
+    "median_increment_dB": 4.303310115650059,
+    "minimum_increment_dB": -4.007517175029528,
+    "p10_increment_dB": -3.6891374064970157,
+    "maximum_increment_dB": 19.093768955585976,
+    "points_ge_3dB": 48,
+    "points_le_minus_3dB": 19,
+    "robust_XYZ_vs_commonZ": {
+      "median_dB_commonZ_over_XYZ": 0.18898610917683534,
+      "mean_abs_dB": 0.5249355406037474,
+      "p10_dB": -0.7303101419411883,
+      "p90_dB": 1.0065543314026093,
+      "max_abs_dB": 1.0824024463024957
+    }
+  },
+  "best_mean": {
+    "phase_code": "0202",
+    "mean_increment_dB": 5.801132589576277,
+    "median_increment_dB": 5.106885691261502,
+    "minimum_increment_dB": -4.19826355783193,
+    "p10_increment_dB": -3.863856221096839,
+    "maximum_increment_dB": 18.560025608586244,
+    "points_ge_3dB": 50,
+    "points_le_minus_3dB": 21,
+    "mean_XYZ_vs_commonZ": {
+      "median_dB_commonZ_over_XYZ": 0.17865745006314027,
+      "mean_abs_dB": 0.5682610385851057,
+      "p10_dB": -0.7746237419573254,
+      "p90_dB": 0.9840792315029283,
+      "max_abs_dB": 1.5268205756884121
+    },
+    "default_XYZ_vs_commonZ": {
+      "median_dB_commonZ_over_XYZ": 0.17865744989002147,
+      "mean_abs_dB": 0.5682610384688058,
+      "p10_dB": -0.7746237418009384,
+      "p90_dB": 0.9840792313461759,
+      "max_abs_dB": 1.5268205757489581
+    }
+  },
+  "default_0202": {
+    "phase_code": "0202",
+    "mean_increment_dB": 5.801132589576277,
+    "median_increment_dB": 5.106885691261502,
+    "minimum_increment_dB": -4.19826355783193,
+    "p10_increment_dB": -3.863856221096839,
+    "maximum_increment_dB": 18.560025608586244,
+    "points_ge_3dB": 50,
+    "points_le_minus_3dB": 21,
+    "mean_XYZ_vs_commonZ": {
+      "median_dB_commonZ_over_XYZ": 0.17865745006314027,
+      "mean_abs_dB": 0.5682610385851057,
+      "p10_dB": -0.7746237419573254,
+      "p90_dB": 0.9840792315029283,
+      "max_abs_dB": 1.5268205756884121
+    },
+    "default_XYZ_vs_commonZ": {
+      "median_dB_commonZ_over_XYZ": 0.17865744989002147,
+      "mean_abs_dB": 0.5682610384688058,
+      "p10_dB": -0.7746237418009384,
+      "p90_dB": 0.9840792313461759,
+      "max_abs_dB": 1.5268205757489581
+    }
+  },
+  "top_15": [
+    {
+      "phase_code": "1122",
+      "mean_increment_dB": 5.72910099587611,
+      "median_increment_dB": 4.303310115650059,
+      "minimum_increment_dB": -4.007517175029528,
+      "p10_increment_dB": -3.6891374064970157,
+      "maximum_increment_dB": 19.093768955585976,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 19,
+      "robust_XYZ_vs_commonZ": {
+        "median_dB_commonZ_over_XYZ": 0.18898610917683534,
+        "mean_abs_dB": 0.5249355406037474,
+        "p10_dB": -0.7303101419411883,
+        "p90_dB": 1.0065543314026093,
+        "max_abs_dB": 1.0824024463024957
+      }
+    },
+    {
+      "phase_code": "1121",
+      "mean_increment_dB": 5.669508896813374,
+      "median_increment_dB": 4.135567133902069,
+      "minimum_increment_dB": -4.015045721555857,
+      "p10_increment_dB": -3.6990668548029513,
+      "maximum_increment_dB": 19.114293286296995,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 19
+    },
+    {
+      "phase_code": "1120",
+      "mean_increment_dB": 5.629362389871046,
+      "median_increment_dB": 4.073808209586344,
+      "minimum_increment_dB": -4.024518178001138,
+      "p10_increment_dB": -3.7002719788987295,
+      "maximum_increment_dB": 19.111993445988077,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 19
+    },
+    {
+      "phase_code": "1022",
+      "mean_increment_dB": 5.61769127256763,
+      "median_increment_dB": 4.008896212607228,
+      "minimum_increment_dB": -4.064365257505114,
+      "p10_increment_dB": -3.7256302426617784,
+      "maximum_increment_dB": 19.24034058566711,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "0122",
+      "mean_increment_dB": 5.75865787425863,
+      "median_increment_dB": 4.503615440053183,
+      "minimum_increment_dB": -4.062808086850048,
+      "p10_increment_dB": -3.7317848588391023,
+      "maximum_increment_dB": 18.91981085155209,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1021",
+      "mean_increment_dB": 5.555433689972522,
+      "median_increment_dB": 3.8224606619983597,
+      "minimum_increment_dB": -4.070737551428319,
+      "p10_increment_dB": -3.7350380387763553,
+      "maximum_increment_dB": 19.26984880070756,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1020",
+      "mean_increment_dB": 5.5186252154884405,
+      "median_increment_dB": 3.7740561447614973,
+      "minimum_increment_dB": -4.080358408417737,
+      "p10_increment_dB": -3.7365099470351826,
+      "maximum_increment_dB": 19.254315991784598,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1102",
+      "mean_increment_dB": 5.768367997321267,
+      "median_increment_dB": 4.381083698874557,
+      "minimum_increment_dB": -4.048928873370252,
+      "p10_increment_dB": -3.738760148949229,
+      "maximum_increment_dB": 19.34726656280427,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 19
+    },
+    {
+      "phase_code": "0121",
+      "mean_increment_dB": 5.699571265691896,
+      "median_increment_dB": 4.319438606656691,
+      "minimum_increment_dB": -4.070866829338059,
+      "p10_increment_dB": -3.739399763223029,
+      "maximum_increment_dB": 18.94331152706616,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "0120",
+      "mean_increment_dB": 5.661690470550456,
+      "median_increment_dB": 4.260886226234179,
+      "minimum_increment_dB": -4.0804208458753966,
+      "p10_increment_dB": -3.7537554423533175,
+      "maximum_increment_dB": 18.93947709542557,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "0102",
+      "mean_increment_dB": 5.796548442140339,
+      "median_increment_dB": 4.597224138384254,
+      "minimum_increment_dB": -4.105626307087334,
+      "p10_increment_dB": -3.7538071713029124,
+      "maximum_increment_dB": 19.147256663424837,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1101",
+      "mean_increment_dB": 5.707668816720552,
+      "median_increment_dB": 4.2021901133363375,
+      "minimum_increment_dB": -4.0758513797525895,
+      "p10_increment_dB": -3.760742293642867,
+      "maximum_increment_dB": 19.355143238367038,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 19
+    },
+    {
+      "phase_code": "1112",
+      "mean_increment_dB": 5.680403060615647,
+      "median_increment_dB": 3.792155604728543,
+      "minimum_increment_dB": -4.106279977736999,
+      "p10_increment_dB": -3.7720847483774897,
+      "maximum_increment_dB": 20.082057896448525,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1100",
+      "mean_increment_dB": 5.672037454692234,
+      "median_increment_dB": 4.1775110958753165,
+      "minimum_increment_dB": -4.086196594317287,
+      "p10_increment_dB": -3.7736378102755217,
+      "maximum_increment_dB": 19.360878769205954,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "2122",
+      "mean_increment_dB": 5.7296314530526535,
+      "median_increment_dB": 4.383264156464708,
+      "minimum_increment_dB": -4.086290060215289,
+      "p10_increment_dB": -3.7798993325589727,
+      "maximum_increment_dB": 18.923389454009026,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 21
+    }
+  ],
+  "all_81": [
+    {
+      "phase_code": "1122",
+      "mean_increment_dB": 5.72910099587611,
+      "median_increment_dB": 4.303310115650059,
+      "minimum_increment_dB": -4.007517175029528,
+      "p10_increment_dB": -3.6891374064970157,
+      "maximum_increment_dB": 19.093768955585976,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 19,
+      "robust_XYZ_vs_commonZ": {
+        "median_dB_commonZ_over_XYZ": 0.18898610917683534,
+        "mean_abs_dB": 0.5249355406037474,
+        "p10_dB": -0.7303101419411883,
+        "p90_dB": 1.0065543314026093,
+        "max_abs_dB": 1.0824024463024957
+      }
+    },
+    {
+      "phase_code": "1121",
+      "mean_increment_dB": 5.669508896813374,
+      "median_increment_dB": 4.135567133902069,
+      "minimum_increment_dB": -4.015045721555857,
+      "p10_increment_dB": -3.6990668548029513,
+      "maximum_increment_dB": 19.114293286296995,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 19
+    },
+    {
+      "phase_code": "1120",
+      "mean_increment_dB": 5.629362389871046,
+      "median_increment_dB": 4.073808209586344,
+      "minimum_increment_dB": -4.024518178001138,
+      "p10_increment_dB": -3.7002719788987295,
+      "maximum_increment_dB": 19.111993445988077,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 19
+    },
+    {
+      "phase_code": "1022",
+      "mean_increment_dB": 5.61769127256763,
+      "median_increment_dB": 4.008896212607228,
+      "minimum_increment_dB": -4.064365257505114,
+      "p10_increment_dB": -3.7256302426617784,
+      "maximum_increment_dB": 19.24034058566711,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "0122",
+      "mean_increment_dB": 5.75865787425863,
+      "median_increment_dB": 4.503615440053183,
+      "minimum_increment_dB": -4.062808086850048,
+      "p10_increment_dB": -3.7317848588391023,
+      "maximum_increment_dB": 18.91981085155209,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1021",
+      "mean_increment_dB": 5.555433689972522,
+      "median_increment_dB": 3.8224606619983597,
+      "minimum_increment_dB": -4.070737551428319,
+      "p10_increment_dB": -3.7350380387763553,
+      "maximum_increment_dB": 19.26984880070756,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1020",
+      "mean_increment_dB": 5.5186252154884405,
+      "median_increment_dB": 3.7740561447614973,
+      "minimum_increment_dB": -4.080358408417737,
+      "p10_increment_dB": -3.7365099470351826,
+      "maximum_increment_dB": 19.254315991784598,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1102",
+      "mean_increment_dB": 5.768367997321267,
+      "median_increment_dB": 4.381083698874557,
+      "minimum_increment_dB": -4.048928873370252,
+      "p10_increment_dB": -3.738760148949229,
+      "maximum_increment_dB": 19.34726656280427,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 19
+    },
+    {
+      "phase_code": "0121",
+      "mean_increment_dB": 5.699571265691896,
+      "median_increment_dB": 4.319438606656691,
+      "minimum_increment_dB": -4.070866829338059,
+      "p10_increment_dB": -3.739399763223029,
+      "maximum_increment_dB": 18.94331152706616,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "0120",
+      "mean_increment_dB": 5.661690470550456,
+      "median_increment_dB": 4.260886226234179,
+      "minimum_increment_dB": -4.0804208458753966,
+      "p10_increment_dB": -3.7537554423533175,
+      "maximum_increment_dB": 18.93947709542557,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "0102",
+      "mean_increment_dB": 5.796548442140339,
+      "median_increment_dB": 4.597224138384254,
+      "minimum_increment_dB": -4.105626307087334,
+      "p10_increment_dB": -3.7538071713029124,
+      "maximum_increment_dB": 19.147256663424837,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1101",
+      "mean_increment_dB": 5.707668816720552,
+      "median_increment_dB": 4.2021901133363375,
+      "minimum_increment_dB": -4.0758513797525895,
+      "p10_increment_dB": -3.760742293642867,
+      "maximum_increment_dB": 19.355143238367038,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 19
+    },
+    {
+      "phase_code": "1112",
+      "mean_increment_dB": 5.680403060615647,
+      "median_increment_dB": 3.792155604728543,
+      "minimum_increment_dB": -4.106279977736999,
+      "p10_increment_dB": -3.7720847483774897,
+      "maximum_increment_dB": 20.082057896448525,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1100",
+      "mean_increment_dB": 5.672037454692234,
+      "median_increment_dB": 4.1775110958753165,
+      "minimum_increment_dB": -4.086196594317287,
+      "p10_increment_dB": -3.7736378102755217,
+      "maximum_increment_dB": 19.360878769205954,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "2122",
+      "mean_increment_dB": 5.7296314530526535,
+      "median_increment_dB": 4.383264156464708,
+      "minimum_increment_dB": -4.086290060215289,
+      "p10_increment_dB": -3.7798993325589727,
+      "maximum_increment_dB": 18.923389454009026,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2121",
+      "mean_increment_dB": 5.67293685802738,
+      "median_increment_dB": 4.223511175880388,
+      "minimum_increment_dB": -4.094246191011522,
+      "p10_increment_dB": -3.7868452056202115,
+      "maximum_increment_dB": 18.94232865886,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "0101",
+      "mean_increment_dB": 5.736522813374352,
+      "median_increment_dB": 4.3985801528119985,
+      "minimum_increment_dB": -4.132663481086681,
+      "p10_increment_dB": -3.7891973711889726,
+      "maximum_increment_dB": 19.15619831055728,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1111",
+      "mean_increment_dB": 5.610916201506308,
+      "median_increment_dB": 3.5831646253244873,
+      "minimum_increment_dB": -4.133848129578306,
+      "p10_increment_dB": -3.7911399558019996,
+      "maximum_increment_dB": 20.083531924199622,
+      "points_ge_3dB": 46,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "0100",
+      "mean_increment_dB": 5.702679966428089,
+      "median_increment_dB": 4.3728132969303655,
+      "minimum_increment_dB": -4.143163221714198,
+      "p10_increment_dB": -3.791392762774603,
+      "maximum_increment_dB": 19.161615716026343,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2102",
+      "mean_increment_dB": 5.762420354204957,
+      "median_increment_dB": 4.457747849857773,
+      "minimum_increment_dB": -4.124935257516443,
+      "p10_increment_dB": -3.7982448392727206,
+      "maximum_increment_dB": 19.12865844243762,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1222",
+      "mean_increment_dB": 5.729781403901239,
+      "median_increment_dB": 4.836474308120884,
+      "minimum_increment_dB": -4.099931854644118,
+      "p10_increment_dB": -3.800387061014518,
+      "maximum_increment_dB": 18.440230610210715,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "2120",
+      "mean_increment_dB": 5.637451529029091,
+      "median_increment_dB": 4.174137737330697,
+      "minimum_increment_dB": -4.106479897065674,
+      "p10_increment_dB": -3.8008763292208347,
+      "maximum_increment_dB": 18.94338297281388,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "0022",
+      "mean_increment_dB": 5.643760132497818,
+      "median_increment_dB": 4.1657750511856735,
+      "minimum_increment_dB": -4.117589149328598,
+      "p10_increment_dB": -3.801399890518568,
+      "maximum_increment_dB": 19.08144699927902,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1002",
+      "mean_increment_dB": 5.649418201688903,
+      "median_increment_dB": 4.0664460932198505,
+      "minimum_increment_dB": -4.106798088758761,
+      "p10_increment_dB": -3.804518002967066,
+      "maximum_increment_dB": 19.49130585794784,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "1110",
+      "mean_increment_dB": 5.569609825106,
+      "median_increment_dB": 3.5410338254812026,
+      "minimum_increment_dB": -4.14337680904848,
+      "p10_increment_dB": -3.80584070347199,
+      "maximum_increment_dB": 20.09292754358993,
+      "points_ge_3dB": 46,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2101",
+      "mean_increment_dB": 5.706320941005542,
+      "median_increment_dB": 4.287491071367745,
+      "minimum_increment_dB": -4.139937174970017,
+      "p10_increment_dB": -3.8074710773088465,
+      "maximum_increment_dB": 19.135109864186333,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "0021",
+      "mean_increment_dB": 5.582650006462024,
+      "median_increment_dB": 3.980169191146354,
+      "minimum_increment_dB": -4.123797808641946,
+      "p10_increment_dB": -3.807485805254382,
+      "maximum_increment_dB": 19.11501578771315,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "1221",
+      "mean_increment_dB": 5.672416489594467,
+      "median_increment_dB": 4.627569854250783,
+      "minimum_increment_dB": -4.108319625261421,
+      "p10_increment_dB": -3.809434280887691,
+      "maximum_increment_dB": 18.459023061748503,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "0222",
+      "mean_increment_dB": 5.759049001017577,
+      "median_increment_dB": 4.991708774584053,
+      "minimum_increment_dB": -4.1561875753409865,
+      "p10_increment_dB": -3.8142424463173636,
+      "maximum_increment_dB": 18.256842144973046,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1220",
+      "mean_increment_dB": 5.631587828356733,
+      "median_increment_dB": 4.61596880946727,
+      "minimum_increment_dB": -4.118234186137079,
+      "p10_increment_dB": -3.8145581463676366,
+      "maximum_increment_dB": 18.437947343281387,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 20
+    },
+    {
+      "phase_code": "0002",
+      "mean_increment_dB": 5.674037353396988,
+      "median_increment_dB": 4.236659782140613,
+      "minimum_increment_dB": -4.1608266190688985,
+      "p10_increment_dB": -3.816698668889881,
+      "maximum_increment_dB": 19.301311254667198,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "0020",
+      "mean_increment_dB": 5.5479226399747015,
+      "median_increment_dB": 3.9284070052053663,
+      "minimum_increment_dB": -4.1334655772988915,
+      "p10_increment_dB": -3.820734755692602,
+      "maximum_increment_dB": 19.097537244787844,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "0221",
+      "mean_increment_dB": 5.702007418156432,
+      "median_increment_dB": 4.778235726379154,
+      "minimum_increment_dB": -4.164713442128602,
+      "p10_increment_dB": -3.820830154930016,
+      "maximum_increment_dB": 18.27626380201759,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2100",
+      "mean_increment_dB": 5.675604694954448,
+      "median_increment_dB": 4.3129275072433515,
+      "minimum_increment_dB": -4.151215793960778,
+      "p10_increment_dB": -3.822709268963879,
+      "maximum_increment_dB": 19.14535758876475,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "1202",
+      "mean_increment_dB": 5.774047293681529,
+      "median_increment_dB": 4.959834418055947,
+      "minimum_increment_dB": -4.14061183921417,
+      "p10_increment_dB": -3.824270458180529,
+      "maximum_increment_dB": 18.77002903814596,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1001",
+      "mean_increment_dB": 5.586734865711492,
+      "median_increment_dB": 3.859329658814745,
+      "minimum_increment_dB": -4.132308949060627,
+      "p10_increment_dB": -3.8268251732901284,
+      "maximum_increment_dB": 19.508575019182256,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2112",
+      "mean_increment_dB": 5.678542489081249,
+      "median_increment_dB": 3.946432249414243,
+      "minimum_increment_dB": -4.182618329389681,
+      "p10_increment_dB": -3.830708584321243,
+      "maximum_increment_dB": 19.868086698891098,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "0001",
+      "mean_increment_dB": 5.612394344489743,
+      "median_increment_dB": 4.0210665531007725,
+      "minimum_increment_dB": -4.186542016395787,
+      "p10_increment_dB": -3.8336368943522907,
+      "maximum_increment_dB": 19.320413158943108,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "1201",
+      "mean_increment_dB": 5.718690312366687,
+      "median_increment_dB": 4.762871415874822,
+      "minimum_increment_dB": -4.151560071950141,
+      "p10_increment_dB": -3.8336672649348276,
+      "maximum_increment_dB": 18.7763535152494,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "0220",
+      "mean_increment_dB": 5.6639432671032335,
+      "median_increment_dB": 4.6831187396114675,
+      "minimum_increment_dB": -4.174871498606963,
+      "p10_increment_dB": -3.835449233789074,
+      "maximum_increment_dB": 18.253384358166105,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1000",
+      "mean_increment_dB": 5.553913442424894,
+      "median_increment_dB": 3.8610457109206187,
+      "minimum_increment_dB": -4.142932466159158,
+      "p10_increment_dB": -3.839904844584386,
+      "maximum_increment_dB": 19.502875689173635,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1012",
+      "mean_increment_dB": 5.558198845641833,
+      "median_increment_dB": 3.4656669430833142,
+      "minimum_increment_dB": -4.159282996761604,
+      "p10_increment_dB": -3.8409779700855298,
+      "maximum_increment_dB": 20.18765205840711,
+      "points_ge_3dB": 46,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2022",
+      "mean_increment_dB": 5.613672203678475,
+      "median_increment_dB": 4.014099925896282,
+      "minimum_increment_dB": -4.143508922394059,
+      "p10_increment_dB": -3.8462818650351633,
+      "maximum_increment_dB": 19.066549044201693,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1200",
+      "mean_increment_dB": 5.684065463578324,
+      "median_increment_dB": 4.781954373714784,
+      "minimum_increment_dB": -4.162421017436126,
+      "p10_increment_dB": -3.8472279728432985,
+      "maximum_increment_dB": 18.765253017244653,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "0000",
+      "mean_increment_dB": 5.581377955697443,
+      "median_increment_dB": 4.0208581011652615,
+      "minimum_increment_dB": -4.197117171899994,
+      "p10_increment_dB": -3.848423881615921,
+      "maximum_increment_dB": 19.313891304533794,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2021",
+      "mean_increment_dB": 5.553974447228442,
+      "median_increment_dB": 3.893950548500966,
+      "minimum_increment_dB": -4.150118748359447,
+      "p10_increment_dB": -3.8518048670577283,
+      "maximum_increment_dB": 19.095862142450418,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2111",
+      "mean_increment_dB": 5.613816650874361,
+      "median_increment_dB": 3.761123470204275,
+      "minimum_increment_dB": -4.195761456865371,
+      "p10_increment_dB": -3.8523319139735857,
+      "maximum_increment_dB": 19.865941729190773,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2110",
+      "mean_increment_dB": 5.576371149094967,
+      "median_increment_dB": 3.7546492574436776,
+      "minimum_increment_dB": -4.207802401715182,
+      "p10_increment_dB": -3.8564534246896103,
+      "maximum_increment_dB": 19.878734851064635,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "0112",
+      "mean_increment_dB": 5.712170070082637,
+      "median_increment_dB": 4.039884983697962,
+      "minimum_increment_dB": -4.160892381214874,
+      "p10_increment_dB": -3.8568614381912028,
+      "maximum_increment_dB": 19.885410771384034,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1212",
+      "mean_increment_dB": 5.692165107499265,
+      "median_increment_dB": 4.441654159526372,
+      "minimum_increment_dB": -4.206598074476599,
+      "p10_increment_dB": -3.858056598834956,
+      "maximum_increment_dB": 19.51002432129599,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1011",
+      "mean_increment_dB": 5.4867207901311,
+      "median_increment_dB": 3.2346311266116574,
+      "minimum_increment_dB": -4.1853933607042535,
+      "p10_increment_dB": -3.8599504015376467,
+      "maximum_increment_dB": 20.199408368148607,
+      "points_ge_3dB": 45,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "1211",
+      "mean_increment_dB": 5.62878841696238,
+      "median_increment_dB": 4.195893394588632,
+      "minimum_increment_dB": -4.213682578303314,
+      "p10_increment_dB": -3.863384724811923,
+      "maximum_increment_dB": 19.508861364519788,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "0202",
+      "mean_increment_dB": 5.801132589576277,
+      "median_increment_dB": 5.106885691261502,
+      "minimum_increment_dB": -4.19826355783193,
+      "p10_increment_dB": -3.863856221096839,
+      "maximum_increment_dB": 18.560025608586244,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 21,
+      "mean_XYZ_vs_commonZ": {
+        "median_dB_commonZ_over_XYZ": 0.17865745006314027,
+        "mean_abs_dB": 0.5682610385851057,
+        "p10_dB": -0.7746237419573254,
+        "p90_dB": 0.9840792315029283,
+        "max_abs_dB": 1.5268205756884121
+      },
+      "default_XYZ_vs_commonZ": {
+        "median_dB_commonZ_over_XYZ": 0.17865744989002147,
+        "mean_abs_dB": 0.5682610384688058,
+        "p10_dB": -0.7746237418009384,
+        "p90_dB": 0.9840792313461759,
+        "max_abs_dB": 1.5268205757489581
+      }
+    },
+    {
+      "phase_code": "2020",
+      "mean_increment_dB": 5.521692337205781,
+      "median_increment_dB": 3.880234423438096,
+      "minimum_increment_dB": -4.161694302846602,
+      "p10_increment_dB": -3.8653709238405916,
+      "maximum_increment_dB": 19.082847287096726,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2222",
+      "mean_increment_dB": 5.743481104298582,
+      "median_increment_dB": 4.901337417954255,
+      "minimum_increment_dB": -4.177361820867843,
+      "p10_increment_dB": -3.866550070961327,
+      "maximum_increment_dB": 18.25798018786773,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2002",
+      "mean_increment_dB": 5.638629831828678,
+      "median_increment_dB": 4.134162243475664,
+      "minimum_increment_dB": -4.1788549211894965,
+      "p10_increment_dB": -3.8667264633483005,
+      "maximum_increment_dB": 19.26518136897096,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2221",
+      "mean_increment_dB": 5.688896744527684,
+      "median_increment_dB": 4.7397833856778,
+      "minimum_increment_dB": -4.18523230560747,
+      "p10_increment_dB": -3.8717594953735595,
+      "maximum_increment_dB": 18.274961522848074,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "1010",
+      "mean_increment_dB": 5.447353336286148,
+      "median_increment_dB": 3.2067672592584837,
+      "minimum_increment_dB": -4.194935988354992,
+      "p10_increment_dB": -3.8733998622863632,
+      "maximum_increment_dB": 20.199057828380468,
+      "points_ge_3dB": 45,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2001",
+      "mean_increment_dB": 5.580417207274842,
+      "median_increment_dB": 3.982548040993537,
+      "minimum_increment_dB": -4.1915404836734504,
+      "p10_increment_dB": -3.87532390904429,
+      "maximum_increment_dB": 19.281523997037166,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "0111",
+      "mean_increment_dB": 5.643626761371858,
+      "median_increment_dB": 3.8127170724757686,
+      "minimum_increment_dB": -4.186284191059918,
+      "p10_increment_dB": -3.876888464154065,
+      "maximum_increment_dB": 19.888761823568707,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "1210",
+      "mean_increment_dB": 5.588298025611904,
+      "median_increment_dB": 4.210166037219625,
+      "minimum_increment_dB": -4.224339049550727,
+      "p10_increment_dB": -3.878633738931542,
+      "maximum_increment_dB": 19.501235084558683,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "0201",
+      "mean_increment_dB": 5.746385540091828,
+      "median_increment_dB": 4.90292574510388,
+      "minimum_increment_dB": -4.208519903105466,
+      "p10_increment_dB": -3.8805593726693886,
+      "maximum_increment_dB": 18.5690274562268,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2202",
+      "mean_increment_dB": 5.783161584467121,
+      "median_increment_dB": 5.093942090882694,
+      "minimum_increment_dB": -4.218250398625717,
+      "p10_increment_dB": -3.883208916358383,
+      "maximum_increment_dB": 18.540692243718688,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "0200",
+      "mean_increment_dB": 5.71410310938604,
+      "median_increment_dB": 4.914773771171879,
+      "minimum_increment_dB": -4.21998656098166,
+      "p10_increment_dB": -3.8840980992825243,
+      "maximum_increment_dB": 18.55738414623012,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2220",
+      "mean_increment_dB": 5.653362678635078,
+      "median_increment_dB": 4.73245127551882,
+      "minimum_increment_dB": -4.19605477019109,
+      "p10_increment_dB": -3.885649215254648,
+      "maximum_increment_dB": 18.25696646279382,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2201",
+      "mean_increment_dB": 5.7304522723022995,
+      "median_increment_dB": 4.918008641600992,
+      "minimum_increment_dB": -4.226296240190993,
+      "p10_increment_dB": -3.8870044591597392,
+      "maximum_increment_dB": 18.54659554448274,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2000",
+      "mean_increment_dB": 5.552338455344019,
+      "median_increment_dB": 4.017822018698004,
+      "minimum_increment_dB": -4.202807889629517,
+      "p10_increment_dB": -3.8895438097771367,
+      "maximum_increment_dB": 19.279486512873323,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 23
+    },
+    {
+      "phase_code": "0110",
+      "mean_increment_dB": 5.604453795327657,
+      "median_increment_dB": 3.76369053120117,
+      "minimum_increment_dB": -4.197545178983978,
+      "p10_increment_dB": -3.890608147906575,
+      "maximum_increment_dB": 19.897267291761437,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "0012",
+      "mean_increment_dB": 5.586821975956858,
+      "median_increment_dB": 3.6640029739216886,
+      "minimum_increment_dB": -4.215930207295967,
+      "p10_increment_dB": -3.891500354908938,
+      "maximum_increment_dB": 19.999811616184694,
+      "points_ge_3dB": 47,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2012",
+      "mean_increment_dB": 5.551292684543915,
+      "median_increment_dB": 3.560582964009561,
+      "minimum_increment_dB": -4.2360284672519475,
+      "p10_increment_dB": -3.8937427101179223,
+      "maximum_increment_dB": 19.962784086841744,
+      "points_ge_3dB": 46,
+      "points_le_minus_3dB": 21
+    },
+    {
+      "phase_code": "2011",
+      "mean_increment_dB": 5.484440552993367,
+      "median_increment_dB": 3.4054515165884864,
+      "minimum_increment_dB": -4.247388065041421,
+      "p10_increment_dB": -3.89958077940321,
+      "maximum_increment_dB": 19.971608026264533,
+      "points_ge_3dB": 46,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2200",
+      "mean_increment_dB": 5.701647934804588,
+      "median_increment_dB": 4.992336952707541,
+      "minimum_increment_dB": -4.237889039602464,
+      "p10_increment_dB": -3.902396220661589,
+      "maximum_increment_dB": 18.53989105217927,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2010",
+      "mean_increment_dB": 5.448653558539137,
+      "median_increment_dB": 3.4050279959239207,
+      "minimum_increment_dB": -4.2593775145255774,
+      "p10_increment_dB": -3.915212683023012,
+      "maximum_increment_dB": 19.97387216730449,
+      "points_ge_3dB": 46,
+      "points_le_minus_3dB": 23
+    },
+    {
+      "phase_code": "0011",
+      "mean_increment_dB": 5.5166986405460285,
+      "median_increment_dB": 3.4400344017806055,
+      "minimum_increment_dB": -4.239993287317226,
+      "p10_increment_dB": -3.924743588481527,
+      "maximum_increment_dB": 20.014211145002715,
+      "points_ge_3dB": 46,
+      "points_le_minus_3dB": 23
+    },
+    {
+      "phase_code": "0010",
+      "mean_increment_dB": 5.479362386255473,
+      "median_increment_dB": 3.4041916402234236,
+      "minimum_increment_dB": -4.251367248348923,
+      "p10_increment_dB": -3.9280627589857295,
+      "maximum_increment_dB": 20.012534000521775,
+      "points_ge_3dB": 46,
+      "points_le_minus_3dB": 23
+    },
+    {
+      "phase_code": "2212",
+      "mean_increment_dB": 5.705126539496821,
+      "median_increment_dB": 4.629200557603424,
+      "minimum_increment_dB": -4.27778050952333,
+      "p10_increment_dB": -3.9423312389310836,
+      "maximum_increment_dB": 19.285862690566134,
+      "points_ge_3dB": 50,
+      "points_le_minus_3dB": 23
+    },
+    {
+      "phase_code": "0212",
+      "mean_increment_dB": 5.7239783145716965,
+      "median_increment_dB": 4.622283699572428,
+      "minimum_increment_dB": -4.255293832657973,
+      "p10_increment_dB": -3.945539340072876,
+      "maximum_increment_dB": 19.30359711746873,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "0211",
+      "mean_increment_dB": 5.660831965985353,
+      "median_increment_dB": 4.368871691361537,
+      "minimum_increment_dB": -4.264076946858734,
+      "p10_increment_dB": -3.952316954693302,
+      "maximum_increment_dB": 19.306225293642775,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 22
+    },
+    {
+      "phase_code": "2211",
+      "mean_increment_dB": 5.643868539552744,
+      "median_increment_dB": 4.32432490243877,
+      "minimum_increment_dB": -4.284045814680517,
+      "p10_increment_dB": -3.9572033717138373,
+      "maximum_increment_dB": 19.284273171299333,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 23
+    },
+    {
+      "phase_code": "2210",
+      "mean_increment_dB": 5.608504824409343,
+      "median_increment_dB": 4.35021513251627,
+      "minimum_increment_dB": -4.296406865210134,
+      "p10_increment_dB": -3.9618839616362536,
+      "maximum_increment_dB": 19.279822163892717,
+      "points_ge_3dB": 49,
+      "points_le_minus_3dB": 23
+    },
+    {
+      "phase_code": "0210",
+      "mean_increment_dB": 5.623088735680946,
+      "median_increment_dB": 4.372148683396973,
+      "minimum_increment_dB": -4.276355072781954,
+      "p10_increment_dB": -3.9667062703977063,
+      "maximum_increment_dB": 19.297508631307256,
+      "points_ge_3dB": 48,
+      "points_le_minus_3dB": 22
+    }
+  ]
+}
