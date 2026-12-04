@@ -28,7 +28,10 @@ For `SG_d(m)`, write `r=d+1`, `phi=theta/2`, and
 For the theorem convention `H⁻=D−A_U`, the arbitrary-axis H⁴ defect is
 
 $$
-\Delta_4=-16s^2 \sum_{b=0}^{r^{m-1}-1} \sum_{\substack{0\le i<j\le d\\(i,j)\ne(0,1)}} \left(1-n_{rb+i}\cdot n_{rb+j}\right).
+\Delta_4 = -16 s^{2}
+\sum_{b=0}^{r^{m-1}-1}
+\sum_{\substack{0 \le i < j \le d \\ (i,j) \neq (0,1)}}
+\bigl(1 - n_{rb+i}\cdot n_{rb+j}\bigr).
 $$
 
 Only pairs of cells within the same level-one block contribute; the first pair `(0,1)`
@@ -68,11 +71,13 @@ $$
 where
 
 $$
-a_{0,b}=\sum_{i<j}W^{(0)}_{ij}(n_i\cdot n_j-1),
+a_{0,b} = \sum_{i<j} W_{ij}^{(0)} (n_i \cdot n_j - 1),
 $$
 
 $$
-a_{1,b}=\sum_{i<j}W^{(1)}_{ij}(n_i\cdot n_j-1), \quad b_{3,b}=\sum_{j\ge2}W^{(3)}\det(n_0,n_1,n_j).
+a_{1,b} = \sum_{i<j} W_{ij}^{(1)} (n_i \cdot n_j - 1),
+\qquad
+b_{3,b} = \sum_{j \ge 2} W^{(3)} \det(n_0,n_1,n_j).
 $$
 
 There are no cross-block pair terms in this H⁶ law. The determinant term is the
