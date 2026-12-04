@@ -122,3 +122,27 @@ def test_recorded_damping_band_survives_all_assumed_damping_cases():
     for case in data['cases']:
         assert any(b['min_dB']>=3.0 for b in case['bands_ge_3dB'])
 
+def test_mass_matrix_cholesky_positive_definite(hybrid):
+    """Full mass matrix M must admit a Cholesky factorization (SPD check)."""
+    import numpy as np
+    from scipy.linalg import cholesky
+    M = hybrid["M"]
+    Md = M.toarray() if hasattr(M, "toarray") else np.asarray(M)
+    L = cholesky(Md, lower=True, check_finite=False)
+    assert L.shape == Md.shape
+    recon = L @ L.T
+    rel = np.linalg.norm(recon - Md) / max(np.linalg.norm(Md), 1e-30)
+    assert rel < 1e-8
+
+
+def test_cholesky_rejects_non_positive_definite_matrix():
+    """Sanity: a deliberately non-SPD matrix must make Cholesky fail."""
+    import numpy as np
+    from scipy.linalg import cholesky, LinAlgError
+    bad = np.array([[1.0, 2.0], [2.0, 1.0]])
+    try:
+        cholesky(bad, lower=True, check_finite=False)
+        raised = False
+    except LinAlgError:
+        raised = True
+    assert raised, "Cholesky should reject a matrix with a negative eigenvalue"
