@@ -99,9 +99,7 @@ For the three-dimensional simplex model, the documented fourth-moment
 defect is
 
 $$
-\Delta_4 =
--64\cdot 4^{m-1}
-\sin^2\left(\frac{\theta}{2}\right).
+\Delta_4 = -64\cdot 4^{m-1} \sin^2\left(\frac{\theta}{2}\right).
 $$
 
 This expression concerns the stated non-commuting and commuting
@@ -134,8 +132,7 @@ The project contains an exact recursive three-corner Schur boundary model.
 Its symmetric boundary matrix has the form
 
 $$
-S_N(\lambda)=
-(a_N-b_N)I_3+b_NJ_3.
+S_N(\lambda)= (a_N-b_N)I_3+b_NJ_3.
 $$
 
 Its two boundary channels are
@@ -199,11 +196,7 @@ $$
 The real representation is
 
 $$
-\mathcal R(U)=
-\begin{pmatrix}
-\operatorname{Re}U&-\operatorname{Im}U\\
-\operatorname{Im}U&\operatorname{Re}U
-\end{pmatrix}.
+\mathcal R(U)= \begin{pmatrix} \mathrm{Re}U&-\mathrm{Im}U\\ \mathrm{Im}U&\mathrm{Re}U \end{pmatrix}.
 $$
 
 For a unitary SU(2) matrix, this representation is orthogonal:
@@ -215,13 +208,7 @@ $$
 A proposed passive coupling energy is
 
 $$
-V_{\mathrm{core}}
-=
-\frac{\kappa}{2}
-\sum_{(a,b)\in E_m}
-\left\|
-x_a-\mathcal R(U_{ab})x_b
-\right\|^2.
+V_{\mathrm{core}} = \frac{\kappa}{2} \sum_{(a,b)\in E_m} \left\| x_a-\mathcal R(U_{ab})x_b \right\|^2.
 $$
 
 Here:
@@ -249,9 +236,7 @@ three-port boundary operator.
 For a symmetric face subsystem, the effective operator is written
 
 $$
-S_f(\lambda)=
-(a_f(\lambda)-b_f(\lambda))I_3+
-b_f(\lambda)J_3.
+S_f(\lambda)= (a_f(\lambda)-b_f(\lambda))I_3+ b_f(\lambda)J_3.
 $$
 
 The constant boundary channel and the zero-sum boundary channel are
@@ -276,18 +261,11 @@ $$
 The update is
 
 $$
-a_{n+1}
-=
-a_n-
-\frac{2b_n^2(c_n+b_n)}
-{c_n(c_n+3b_n)},
+a_{n+1} = a_n- \frac{2b_n^2(c_n+b_n)} {c_n(c_n+3b_n)},
 $$
 
 $$
-b_{n+1}
-=
--\frac{b_n^2(c_n-b_n)}
-{c_n(c_n+3b_n)}.
+b_{n+1} = -\frac{b_n^2(c_n-b_n)} {c_n(c_n+3b_n)}.
 $$
 
 This recurrence is a design kernel for the surface subsystem.
@@ -325,12 +303,7 @@ $$
 A proposed coupling energy is
 
 $$
-V_{\mathrm{interface},f}
-=
-\frac12
-(s_f-P_fq_f)^T
-C_f
-(s_f-P_fq_f),
+V_{\mathrm{interface},f} = \frac12 (s_f-P_fq_f)^T C_f (s_f-P_fq_f),
 $$
 
 where $C_f$ is a positive-semidefinite interface stiffness matrix.
@@ -356,10 +329,7 @@ $$
 where
 
 $$
-K=
-K_{\mathrm{core}}+
-K_{\mathrm{surface}}+
-K_{\mathrm{interface}}.
+K= K_{\mathrm{core}}+ K_{\mathrm{surface}}+ K_{\mathrm{interface}}.
 $$
 
 The mass matrix must be positive definite:
@@ -397,14 +367,7 @@ $M_0$ and coupling stiffness $\kappa$.
 The predicted eighth-frequency-moment difference is
 
 $$
-\boxed{
-\Delta\sum_j\omega_j^8
-=
--128
-\left(\frac{\kappa}{M_0}\right)^4
-4^{m-1}
-\sin^2\left(\frac{\theta}{2}\right)
-}
+\boxed{ \Delta\sum_j\omega_j^8 = -128 \left(\frac{\kappa}{M_0}\right)^4 4^{m-1} \sin^2\left(\frac{\theta}{2}\right) }
 $$
 
 under the stated operator conventions and with the real four-component

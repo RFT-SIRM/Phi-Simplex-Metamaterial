@@ -28,18 +28,14 @@ For `SG_d(m)`, write `r=d+1`, `phi=theta/2`, and
 For the theorem convention `H⁻=D−A_U`, the arbitrary-axis H⁴ defect is
 
 $$
-\Delta_4=-16s^2
-\sum_{b=0}^{r^{m-1}-1}
-\sum_{\substack{0\le i<j\le d\\(i,j)\ne(0,1)}}
-\left(1-n_{rb+i}\cdot n_{rb+j}\right).
+\Delta_4=-16s^2 \sum_{b=0}^{r^{m-1}-1} \sum_{\substack{0\le i<j\le d\\(i,j)\ne(0,1)}} \left(1-n_{rb+i}\cdot n_{rb+j}\right).
 $$
 
 Only pairs of cells within the same level-one block contribute; the first pair `(0,1)`
 is excluded. The pair-holonomy identity is
 
 $$
-\operatorname{Tr}(U_nU_m^\dagger)
-=2\cos^2\phi+2\sin^2\phi(n\cdot m).
+\mathrm{Tr}(U_nU_m^\dagger) =2\cos^2\phi+2\sin^2\phi(n\cdot m).
 $$
 
 For the XYZ assignment `X,Y,Z` by `k mod 3`, this gives
@@ -66,9 +62,7 @@ counting modules have narrower proof scopes.
 For arbitrary axes, the theorem records
 
 $$
-\Delta_6=\sum_b
-\left(2a_{0,b}s^2+4a_{1,b}cs^2-4b_{3,b}s^3\right),
-\qquad c=\cos\phi,
+\Delta_6=\sum_b \left(2a_{0,b}s^2+4a_{1,b}cs^2-4b_{3,b}s^3\right), \qquad c=\cos\phi,
 $$
 
 where
@@ -78,9 +72,7 @@ a_{0,b}=\sum_{i<j}W^{(0)}_{ij}(n_i\cdot n_j-1),
 $$
 
 $$
-a_{1,b}=\sum_{i<j}W^{(1)}_{ij}(n_i\cdot n_j-1),
-\quad
-b_{3,b}=\sum_{j\ge2}W^{(3)}\det(n_0,n_1,n_j).
+a_{1,b}=\sum_{i<j}W^{(1)}_{ij}(n_i\cdot n_j-1), \quad b_{3,b}=\sum_{j\ge2}W^{(3)}\det(n_0,n_1,n_j).
 $$
 
 There are no cross-block pair terms in this H⁶ law. The determinant term is the
@@ -120,8 +112,7 @@ $$
 Consequently the difference between the two handed configurations is
 
 $$
-\Delta_6(n)-\Delta_6(n_{\mathrm{mirror}})
-=-8b_3\sin^3(\theta/2).
+\Delta_6(n)-\Delta_6(n_{\mathrm{mirror}}) =-8b_3\sin^3(\theta/2).
 $$
 
 This gives a precise handedness control variable absent from H⁴. It is a
@@ -180,8 +171,7 @@ $$
 and updates
 
 $$
-a'=a-\frac{2b^2(c+b)}{c(c+3b)},\qquad
-b'=-\frac{b^2(c-b)}{c(c+3b)}.
+a'=a-\frac{2b^2(c+b)}{c(c+3b)},\qquad b'=-\frac{b^2(c-b)}{c(c+3b)}.
 $$
 
 This is exactly the zero-connection specialization of the matrix-valued recursion below.
@@ -200,9 +190,7 @@ $$
 For boundary vertices $B$ (three corners) and internal vertices $I$, define
 
 $$
-S_N^U(\lambda)=
-Q^+_{BB}-\lambda I_6-
-Q^+_{BI}(Q^+_{II}-\lambda I)^{-1}Q^+_{IB}.
+S_N^U(\lambda)= Q^+_{BB}-\lambda I_6- Q^+_{BI}(Q^+_{II}-\lambda I)^{-1}Q^+_{IB}.
 $$
 
 This is a $6\times6$ matrix, or a $3\times3$ matrix of $2\times2$ blocks. It is
@@ -217,9 +205,7 @@ SG2 level `m+1` is three copies of level `m`, glued pairwise at their corners. T
 port maps are
 
 $$
-(0,1,2)\mapsto(0,3,4),\quad
-(0,1,2)\mapsto(3,1,5),\quad
-(0,1,2)\mapsto(4,5,2),
+(0,1,2)\mapsto(0,3,4),\quad (0,1,2)\mapsto(3,1,5),\quad (0,1,2)\mapsto(4,5,2),
 $$
 
 where parent ports `0,1,2` are outer corners and `3,4,5` are the shared midpoints.
@@ -227,7 +213,7 @@ where parent ports `0,1,2` are outer corners and `3,4,5` are the shared midpoint
 Let `P` duplicate parent coordinates into the three child boundary spaces. Assemble
 
 $$
-A=P^\dagger\operatorname{diag}(S_0,S_1,S_2)P.
+A=P^\dagger\mathrm{diag}(S_0,S_1,S_2)P.
 $$
 
 Each midpoint has appeared in two child matrices, each of which already contains the
@@ -280,33 +266,23 @@ separate H⁸ trace theorem.
 For a complex matrix `A`, define its realification
 
 $$
-\mathcal R(A)=
-\begin{pmatrix}
-\operatorname{Re} A&-\operatorname{Im} A\\
-\operatorname{Im} A&\operatorname{Re} A
-\end{pmatrix}.
+\mathcal R(A)= \begin{pmatrix} \mathrm{Re} A&-\mathrm{Im} A\\ \mathrm{Im} A&\mathrm{Re} A \end{pmatrix}.
 $$
 
 Realification is an algebra homomorphism and
-$\operatorname{Tr}(\mathcal R(A)^p)=2\operatorname{Re}\operatorname{Tr}(A^p)$.
+$\mathrm{Tr}(\mathcal R(A)^p)=2\mathrm{Re}\mathrm{Tr}(A^p)$.
 For the Hermitian connection Laplacian $H^-=D-A_U$, the trace is real. If the
 isolated core stiffness is $K=\kappa\mathcal R(H^-)$ and its mass matrix is
 $M=M_0 I$, then the generalized eigenvalues are $\omega_j^2$, and
 
 $$
-\sum_j\omega_j^8
-=\operatorname{Tr}\left((M^{-1}K)^4\right)
-=2\left(\frac{\kappa}{M_0}\right)^4\operatorname{Tr}((H^-)^4).
+\sum_j\omega_j^8 =\mathrm{Tr}\left((M^{-1}K)^4\right) =2\left(\frac{\kappa}{M_0}\right)^4\mathrm{Tr}((H^-)^4).
 $$
 
 The SG3 model-one H⁴ identity gives
 
 $$
-\boxed{
-\Delta\sum_j\omega_j^8
-=-128\left(\frac{\kappa}{M_0}\right)^4
-4^{m-1}\sin^2\left(\frac{\theta}{2}\right)
-}.
+\boxed{ \Delta\sum_j\omega_j^8 =-128\left(\frac{\kappa}{M_0}\right)^4 4^{m-1}\sin^2\left(\frac{\theta}{2}\right) }.
 $$
 
 This is an exact algebraic consequence of (i) the realification trace identity,

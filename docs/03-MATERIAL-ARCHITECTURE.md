@@ -42,16 +42,13 @@ Its stiffness operator is $D+A_U$.
 For each face port `p`, use the identity-coordinate interface spring
 
 $$
-V_{\mathrm{int}}=\frac{\eta}{2}
-\sum_{f=0}^3\sum_{p\in f}\|x_{c(f,p)}-y_{f,p}\|^2,
-\qquad \eta>0.
+V_{\mathrm{int}}=\frac{\eta}{2} \sum_{f=0}^3\sum_{p\in f}\|x_{c(f,p)}-y_{f,p}\|^2, \qquad \eta>0.
 $$
 
 The assembled conservative system is
 
 $$
-M\ddot z+Kz=0,\qquad
-K=K_c\oplus K_{f_0}\oplus\cdots\oplus K_{f_3}+K_{\mathrm{int}}.
+M\ddot z+Kz=0,\qquad K=K_c\oplus K_{f_0}\oplus\cdots\oplus K_{f_3}+K_{\mathrm{int}}.
 $$
 
 With positive masses and $\eta>0$, every term is a sum of squares, so $K$ is
@@ -179,12 +176,10 @@ For completeness, the isolated-core real four-coordinate stiffness has an exact
 frequency-moment consequence of the theorem's SG3 H⁴ law:
 
 $$
-\Delta\sum_j\omega_j^8
-=-128\left(\frac{\kappa}{M_0}\right)^4
-4^{m-1}\sin^2\left(\frac{\theta}{2}\right).
+\Delta\sum_j\omega_j^8 =-128\left(\frac{\kappa}{M_0}\right)^4 4^{m-1}\sin^2\left(\frac{\theta}{2}\right).
 $$
 
-This follows from $\operatorname{Tr}(\mathcal R(H)^4)=2\operatorname{Tr}(H^4)$
+This follows from $\mathrm{Tr}(\mathcal R(H)^4)=2\mathrm{Tr}(H^4)$
 and $\omega_j^2$ being the eigenvalues of $(\kappa/M_0)\mathcal R(H)$. It is
 not an independent H⁸ theorem and it does not describe the four-panel coupled
 system; adding face panels and interface springs changes the moment.
