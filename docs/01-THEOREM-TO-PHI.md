@@ -27,9 +27,15 @@ For `SG_d(m)`, write `r=d+1`, `phi=theta/2`, and
 
 For the theorem convention `H⁻=D−A_U`, the arbitrary-axis H⁴ defect is
 
-$$
-\Delta_4=-16s^2 \sum_{b=0}^{r^{m-1}-1} \sum_{\substack{0\le i<j\le d\\(i,j)\ne(0,1)}} \left(1-n_{rb+i}\cdot n_{rb+j}\right).
-$$
+```math
+\Delta_4 = -16s^2 \sum_{b=0}^{r^{m-1}-1}
+\left[
+\sum_{j=2}^{d} \left(1-n_{rb}\cdot n_{rb+j}\right)
++
+\sum_{i=1}^{d-1}\sum_{j=i+1}^{d}
+\left(1-n_{rb+i}\cdot n_{rb+j}\right)
+\right].
+```
 
 Only pairs of cells within the same level-one block contribute; the first pair `(0,1)`
 is excluded. The pair-holonomy identity is
@@ -67,13 +73,14 @@ $$
 
 where
 
-$$
-a_{0,b}=\sum_{i<j}W^{(0)}_{ij}(n_i\cdot n_j-1),
-$$
+<p>
+<i>a</i><sub>0,b</sub> = ∑<sub>i&lt;j</sub> <i>W</i><sub>ij</sub><sup>(0)</sup> (<i>n</i><sub>i</sub> · <i>n</i><sub>j</sub> − 1)
+</p>
 
-$$
-a_{1,b}=\sum_{i<j}W^{(1)}_{ij}(n_i\cdot n_j-1), \quad b_{3,b}=\sum_{j\ge2}W^{(3)}\det(n_0,n_1,n_j).
-$$
+<p>
+<i>a</i><sub>1,b</sub> = ∑<sub>i&lt;j</sub> <i>W</i><sub>ij</sub><sup>(1)</sup> (<i>n</i><sub>i</sub> · <i>n</i><sub>j</sub> − 1)<br>
+<i>b</i><sub>3,b</sub> = ∑<sub>j ≥ 2</sub> <i>W</i><sup>(3)</sup> det(<i>n</i><sub>0</sub>, <i>n</i><sub>1</sub>, <i>n</i><sub>j</sub>)
+</p>
 
 There are no cross-block pair terms in this H⁶ law. The determinant term is the
 orientation-sensitive, chiral invariant; it is not recoverable from pairwise dot products
