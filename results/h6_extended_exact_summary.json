@@ -1,0 +1,10 @@
+{
+  "cases": 4,
+  "sg2_phi_sign_map_cases": 2,
+  "all_theorem_Hminus_exact_zero": true,
+  "all_block_law_exact_zero": true,
+  "all_phi_sign_map_exact_zero": true,
+  "angle_nodes_per_case": 13,
+  "arithmetic": "exact rational arithmetic; integer-scaled Gaussian block products",
+  "mirror_chirality_exact_check": true
+}

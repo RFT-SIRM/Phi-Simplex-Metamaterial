@@ -1,0 +1,5 @@
+axis_assignment,dimension_d,level_m,coefficients_Hminus_a0_a1_b3,nodes,theorem_Hminus_exact_residual_zero,theorem_block_law_exact_residual_zero,phi_Hplus_sign_map_checked,phi_Hplus_exact_residual_zero
+rational_nonorthogonal,2,4,"['-3351821756/69615', '14835056/9945', '2205592/69615']",13,True,True,True,True
+rational_nonorthogonal,2,5,"['-10435559864/69615', '36149952/7735', '25978432/69615']",13,True,True,True,True
+rational_nonorthogonal,3,3,"['-10036376416/69615', '32401064/7735', '-947464/3315']",13,True,True,False,
+rational_nonorthogonal,3,4,"['-2393936968/4095', '168687908/9945', '-31976824/69615']",13,True,True,False,
