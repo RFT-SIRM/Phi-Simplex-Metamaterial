@@ -6,6 +6,12 @@ export OPENBLAS_NUM_THREADS=1
 export OMP_NUM_THREADS=1
 export MKL_NUM_THREADS=1
 
+# Base exact theorem traces, direct/recursive matrix Schur, gauge covariance,
+# small coupled spectrum, and graph/figure exports.
+# Runs first: it (re)writes results/verification_summary.json, which the
+# extended theorem checks below read.
+python3 scripts/run_all.py
+
 # Exact high-refinement theorem / Phi bridge certificates.
 python3 scripts/extended_theorem_checks.py
 
@@ -14,9 +20,5 @@ python3 scripts/extended_theorem_checks.py
 # separately with `python3 scripts/h6_local_models.py` when refreshing those tables.
 test -s results/h6_pendant_summary.json
 
-# Base exact theorem traces, direct/recursive matrix Schur, gauge covariance,
-# small coupled spectrum, and graph/figure exports.
-python3 scripts/run_all.py
-
 echo "CORE CALCULATION PASS"
-echo "Run `bash scripts/validate.sh base` and `bash scripts/validate.sh h6` separately for the 71 regression cases."
+echo 'Run separately for the 71 regression cases: bash scripts/validate.sh base ; bash scripts/validate.sh h6'

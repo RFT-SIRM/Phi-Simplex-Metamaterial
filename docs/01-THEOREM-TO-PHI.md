@@ -47,6 +47,9 @@ For the XYZ assignment `X,Y,Z` by `k mod 3`, this gives
 \Delta_4=-16(N_{\mathrm{diff}}(d)-1)(d+1)^{m-1}s^2.
 \]
 
+Here `N_diff(d)` is the number of pairs `0<=i<j<=d` of cells in one level-one block whose axes differ under the `k mod 3` assignment. It includes the pair `(0,1)`, which the `-1` then removes. Thus `N_diff(2)=3` and `N_diff(3)=5`.
+
+
 In particular:
 - `d=2`: \(\Delta_4=-32\cdot3^{m-1}s^2\);
 - `d=3`: \(\Delta_4=-64\cdot4^{m-1}s^2\).
