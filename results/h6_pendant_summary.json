@@ -1,0 +1,13 @@
+{
+  "cases": 15,
+  "pendant_cases": 12,
+  "type_L_cases": 3,
+  "all_exact_zero": true,
+  "nodes_per_case": 13,
+  "dimensions": [
+    2,
+    3,
+    4
+  ],
+  "arithmetic": "exact rational traces with integer-scaled Gaussian blocks"
+}

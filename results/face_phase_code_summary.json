@@ -1,0 +1,133 @@
+{
+  "design": {
+    "core_m": 2,
+    "surf_m": 1,
+    "theta": 3.141592653589793,
+    "eta": 0.02
+  },
+  "codes_tested": 81,
+  "control_frequency": 0.6380436659529762,
+  "best": {
+    "face_phase_shifts": "0202",
+    "lambda_min_xyz": 0.5259758704876287,
+    "lambda_min_common_z": 0.4070997196627132,
+    "frequency_min_xyz": 0.725241939277941,
+    "frequency_min_common_z": 0.6380436659529762,
+    "frequency_ratio": 1.136665055979713,
+    "kramers_pair_error": 1.865174681370263e-14,
+    "min_eigenvalue": 0.5259758704876287
+  },
+  "worst": {
+    "face_phase_shifts": "0111",
+    "lambda_min_xyz": 0.5258721280719301,
+    "lambda_min_common_z": 0.4070997196627132,
+    "frequency_min_xyz": 0.7251704131250324,
+    "frequency_min_common_z": 0.6380436659529762,
+    "frequency_ratio": 1.136552953694673,
+    "kramers_pair_error": 1.4210854715202004e-14,
+    "min_eigenvalue": 0.5258721280719301
+  },
+  "top_10": [
+    {
+      "face_phase_shifts": "0202",
+      "lambda_min_xyz": 0.5259758704876287,
+      "lambda_min_common_z": 0.4070997196627132,
+      "frequency_min_xyz": 0.725241939277941,
+      "frequency_min_common_z": 0.6380436659529762,
+      "frequency_ratio": 1.136665055979713,
+      "kramers_pair_error": 1.865174681370263e-14,
+      "min_eigenvalue": 0.5259758704876287
+    },
+    {
+      "face_phase_shifts": "1202",
+      "lambda_min_xyz": 0.5259688519630771,
+      "lambda_min_common_z": 0.4070997196627132,
+      "frequency_min_xyz": 0.7252371005147744,
+      "frequency_min_common_z": 0.6380436659529762,
+      "frequency_ratio": 1.1366574722304732,
+      "kramers_pair_error": 1.2434497875801753e-14,
+      "min_eigenvalue": 0.5259688519630771
+    },
+    {
+      "face_phase_shifts": "0222",
+      "lambda_min_xyz": 0.5259659727961905,
+      "lambda_min_common_z": 0.4070997196627132,
+      "frequency_min_xyz": 0.7252351155288818,
+      "frequency_min_common_z": 0.6380436659529762,
+      "frequency_ratio": 1.1366543611802449,
+      "kramers_pair_error": 1.7763568394002505e-14,
+      "min_eigenvalue": 0.5259659727961905
+    },
+    {
+      "face_phase_shifts": "0022",
+      "lambda_min_xyz": 0.5259653729524508,
+      "lambda_min_common_z": 0.4070997196627132,
+      "frequency_min_xyz": 0.7252347019775397,
+      "frequency_min_common_z": 0.6380436659529762,
+      "frequency_ratio": 1.13665371302501,
+      "kramers_pair_error": 2.1316282072803006e-14,
+      "min_eigenvalue": 0.5259653729524508
+    },
+    {
+      "face_phase_shifts": "1022",
+      "lambda_min_xyz": 0.5259639774162729,
+      "lambda_min_common_z": 0.4070997196627132,
+      "frequency_min_xyz": 0.7252337398496246,
+      "frequency_min_common_z": 0.6380436659529762,
+      "frequency_ratio": 1.1366522050907315,
+      "kramers_pair_error": 2.042810365310288e-14,
+      "min_eigenvalue": 0.5259639774162729
+    },
+    {
+      "face_phase_shifts": "1201",
+      "lambda_min_xyz": 0.5259634628165403,
+      "lambda_min_common_z": 0.4070997196627132,
+      "frequency_min_xyz": 0.7252333850675521,
+      "frequency_min_common_z": 0.6380436659529762,
+      "frequency_ratio": 1.1366516490440353,
+      "kramers_pair_error": 1.0658141036401503e-14,
+      "min_eigenvalue": 0.5259634628165403
+    },
+    {
+      "face_phase_shifts": "2022",
+      "lambda_min_xyz": 0.5259628603964893,
+      "lambda_min_common_z": 0.4070997196627132,
+      "frequency_min_xyz": 0.7252329697390276,
+      "frequency_min_common_z": 0.6380436659529762,
+      "frequency_ratio": 1.136650998103439,
+      "kramers_pair_error": 2.1316282072803006e-14,
+      "min_eigenvalue": 0.5259628603964893
+    },
+    {
+      "face_phase_shifts": "0220",
+      "lambda_min_xyz": 0.5259624955371162,
+      "lambda_min_common_z": 0.4070997196627132,
+      "frequency_min_xyz": 0.7252327181926613,
+      "frequency_min_common_z": 0.6380436659529762,
+      "frequency_ratio": 1.1366506038571205,
+      "kramers_pair_error": 1.2434497875801753e-14,
+      "min_eigenvalue": 0.5259624955371162
+    },
+    {
+      "face_phase_shifts": "1021",
+      "lambda_min_xyz": 0.5259589133341427,
+      "lambda_min_common_z": 0.4070997196627132,
+      "frequency_min_xyz": 0.725230248496395,
+      "frequency_min_common_z": 0.6380436659529762,
+      "frequency_ratio": 1.1366467331247583,
+      "kramers_pair_error": 2.1316282072803006e-14,
+      "min_eigenvalue": 0.5259589133341427
+    },
+    {
+      "face_phase_shifts": "1002",
+      "lambda_min_xyz": 0.5259586048239409,
+      "lambda_min_common_z": 0.4070997196627132,
+      "frequency_min_xyz": 0.7252300357982568,
+      "frequency_min_common_z": 0.6380436659529762,
+      "frequency_ratio": 1.1366463997649123,
+      "kramers_pair_error": 1.0658141036401503e-14,
+      "min_eigenvalue": 0.5259586048239409
+    }
+  ],
+  "scope_note": "Dimensionless lowest-frequency ratio only; not strength."
+}

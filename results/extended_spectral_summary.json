@@ -1,0 +1,83 @@
+{
+  "theta_grid_rad": [
+    0.35,
+    0.7,
+    1.1,
+    1.5707963267948966,
+    2.1,
+    2.65,
+    3.141592653589793
+  ],
+  "eta_grid": [
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "cases": {
+    "core1_surface1": {
+      "rows": 49,
+      "max_frequency_ratio": 1.1254460539921876,
+      "max_ratio_theta": 3.141592653589793,
+      "max_ratio_eta": 0.02,
+      "min_frequency_ratio": 0.9738034360455836,
+      "min_ratio_theta": 2.1,
+      "min_ratio_eta": 2.0,
+      "max_hermiticity_residual": 0.0,
+      "max_kramers_pair_error": 2.842170943040401e-14,
+      "all_min_eigenvalues_nonnegative_within_1e-10": true
+    },
+    "core1_surface2": {
+      "rows": 49,
+      "max_frequency_ratio": 1.1034564614362226,
+      "max_ratio_theta": 3.141592653589793,
+      "max_ratio_eta": 0.2,
+      "min_frequency_ratio": 1.00075619951383,
+      "min_ratio_theta": 0.35,
+      "min_ratio_eta": 2.0,
+      "max_hermiticity_residual": 0.0,
+      "max_kramers_pair_error": 3.730349362740526e-14,
+      "all_min_eigenvalues_nonnegative_within_1e-10": true
+    },
+    "core1_surface3": {
+      "rows": 49,
+      "max_frequency_ratio": 1.1287696708151498,
+      "max_ratio_theta": 3.141592653589793,
+      "max_ratio_eta": 1.0,
+      "min_frequency_ratio": 1.0011623667597076,
+      "min_ratio_theta": 0.35,
+      "min_ratio_eta": 2.0,
+      "max_hermiticity_residual": 0.0,
+      "max_kramers_pair_error": 1.0125233984581428e-13,
+      "all_min_eigenvalues_nonnegative_within_1e-10": true
+    },
+    "core2_surface1": {
+      "rows": 49,
+      "max_frequency_ratio": 1.136638826748235,
+      "max_ratio_theta": 3.141592653589793,
+      "max_ratio_eta": 0.02,
+      "min_frequency_ratio": 1.0041070662301663,
+      "min_ratio_theta": 0.35,
+      "min_ratio_eta": 2.0,
+      "max_hermiticity_residual": 0.0,
+      "max_kramers_pair_error": 3.552713678800501e-14,
+      "all_min_eigenvalues_nonnegative_within_1e-10": true
+    },
+    "core2_surface2": {
+      "rows": 49,
+      "max_frequency_ratio": 1.1301173802364228,
+      "max_ratio_theta": 3.141592653589793,
+      "max_ratio_eta": 0.02,
+      "min_frequency_ratio": 1.0047773971432503,
+      "min_ratio_theta": 0.35,
+      "min_ratio_eta": 2.0,
+      "max_hermiticity_residual": 0.0,
+      "max_kramers_pair_error": 4.440892098500626e-14,
+      "all_min_eigenvalues_nonnegative_within_1e-10": true
+    }
+  },
+  "scope_note": "Dimensionless resonator eigenfrequency comparison only. This is not a tensile, yield, fracture, fatigue, buckling, or material-strength result."
+}

@@ -1,0 +1,20 @@
+{
+  "dimension_d": 3,
+  "level_m": 2,
+  "h6_nodes": 13,
+  "h4_mirror_invariant_exact": true,
+  "h6_a0_mirror_invariant_exact": true,
+  "h6_a1_mirror_invariant_exact": true,
+  "h6_b3_mirror_odd_exact": true,
+  "coefficients_original": [
+    "-556707232/13923",
+    "80624828/69615",
+    "863144/69615"
+  ],
+  "coefficients_mirrored": [
+    "-556707232/13923",
+    "80624828/69615",
+    "-863144/69615"
+  ],
+  "chirality_contrast_formula": "Delta6(axis)-Delta6(mirror) = -8*b3*sin(theta/2)^3"
+}

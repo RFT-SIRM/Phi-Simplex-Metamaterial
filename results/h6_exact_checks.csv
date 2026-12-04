@@ -1,0 +1,11 @@
+axis_assignment,dimension_d,level_m,coefficients_Hminus_a0_a1_b3,nodes,theorem_Hminus_exact_residual_zero,theorem_block_law_exact_residual_zero,phi_Hplus_sign_map_checked,phi_Hplus_exact_residual_zero
+XYZ,2,1,"[""-3180"", ""96"", ""96""]",13,True,True,True,True
+rational_nonorthogonal,2,1,"[""-7424/5"", ""256/5"", ""-256/5""]",13,True,True,True,True
+XYZ,2,2,"[""-11352"", ""336"", ""336""]",13,True,True,True,True
+rational_nonorthogonal,2,2,"[""-35611208/7735"", ""3406168/23205"", ""63872/23205""]",13,True,True,True,True
+XYZ,2,3,"[""-35880"", ""1056"", ""1056""]",13,True,True,True,True
+rational_nonorthogonal,2,3,"[""-1210523672/69615"", ""37854584/69615"", ""1877672/23205""]",13,True,True,True,True
+XYZ,3,1,"[""-11328"", ""108"", ""132""]",13,True,True,False,
+rational_nonorthogonal,3,1,"[""-521388/65"", ""15464/65"", ""-10912/65""]",13,True,True,False,
+XYZ,3,2,"[""-53496"", ""540"", ""636""]",13,True,True,False,
+rational_nonorthogonal,3,2,"[""-556707232/13923"", ""80624828/69615"", ""863144/69615""]",13,True,True,False,

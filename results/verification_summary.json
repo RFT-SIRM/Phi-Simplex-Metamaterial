@@ -1,0 +1,39 @@
+{
+  "source_commit": "d31b4f09e4628631016e1c851a3bd8ace835c747",
+  "source_commits_reviewed": [
+    "c68290c1fb5cfd5ca994a9a13cdc8bfa2edb6563",
+    "58d8b44e74789d334287a848cfb1d972bc412b9a",
+    "0beff8336e536f2b05a253186c80b62fb3be989a",
+    "d31b4f09e4628631016e1c851a3bd8ace835c747"
+  ],
+  "checks": {
+    "h4_exact_cases": 6,
+    "h4_all_exact_zero": true,
+    "h6_exact_cases": 10,
+    "h6_all_exact_zero": true,
+    "h6_phi_sign_map_exact_cases": 6,
+    "h6_phi_sign_map_all_exact_zero": true,
+    "h6_local_model_exact_cases": 15,
+    "h6_pendant_corner_exact_cases": 12,
+    "h6_pendant_corner_all_exact_zero": true,
+    "h6_type_L_exact_cases": 3,
+    "matrix_schur_cases": 12,
+    "matrix_schur_gauge_covariance_cases": 3,
+    "matrix_schur_max_gauge_covariance_residual": 5.727080519443016e-16,
+    "matrix_schur_max_spectrum_gauge_residual": 1.9490660062463084e-14,
+    "matrix_schur_max_frobenius_residual": 5.438959828090245e-16,
+    "matrix_schur_max_hermiticity_residual": 1.4262760966092848e-16,
+    "phi_scalar_reduction_max_residual": 7.343435057440258e-17,
+    "coupled_sweep_rows": 15,
+    "coupled_sweep_minimum_lambda": 0.12752610460361427,
+    "coupled_sweep_maximum_kramers_pair_error": 3.552713678800501e-14,
+    "h6_extended_exact_cases": 4,
+    "h6_extended_phi_sign_map_cases": 2,
+    "h6_extended_all_exact_zero": true,
+    "h6_extended_phi_sign_map_all_exact_zero": true,
+    "h6_combined_exact_cases": 14,
+    "h6_phi_sign_map_exact_cases_total": 8,
+    "h6_mirror_chirality_exact_check": true
+  },
+  "scope_note": "Exact rational results are finite-level certificates. Matrix Schur and coupled eigenvalues are floating-point numerical checks. No strength claim is established."
+}

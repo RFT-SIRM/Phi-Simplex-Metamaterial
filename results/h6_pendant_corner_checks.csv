@@ -1,0 +1,16 @@
+dimension_d,type,nodes,pendant_model_exact,external_six_cycle_exact
+2,I,13,True,False
+2,E0,13,True,False
+2,E1,13,True,False
+2,G,13,True,False
+2,L,13,False,True
+3,I,13,True,False
+3,E0,13,True,False
+3,E1,13,True,False
+3,G,13,True,False
+3,L,13,False,True
+4,I,13,True,False
+4,E0,13,True,False
+4,E1,13,True,False
+4,G,13,True,False
+4,L,13,False,True
