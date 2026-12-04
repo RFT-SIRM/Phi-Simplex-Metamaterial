@@ -4,6 +4,8 @@
 **Repository baseline:** `64a03720a7eaf4a3a881b86d76507f07a05fa2b2`
 **Research status:** computational model and mathematical bridge; no fabricated specimen or strength claim.
 
+![Phi-Simplex-Metamaterial overview](figures/phi_simplex_overview.jpg)
+
 This package develops the next step from the current `Evgeny-Theorem` results into a
 matrix-valued extension of the three-port recursion in `Phi-Genesis`, then assembles a
 finite SG3-core / four-SG2-face oscillator model.
