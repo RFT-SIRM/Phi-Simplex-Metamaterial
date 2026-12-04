@@ -1356,8 +1356,25 @@ def dynamic_inputs_physical(model: dict):
 
 
 if __name__ == "__main__":
+    # Legacy entry point. Canonical path: bash scripts/run_all.sh
     import argparse
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--out-dir",type=Path,default=None)
-    args=parser.parse_args()
+    import sys
+    parser = argparse.ArgumentParser(
+        description="LEGACY / DISABLED by default. Use: bash scripts/run_all.sh"
+    )
+    parser.add_argument("--out-dir", type=Path, default=None)
+    parser.add_argument(
+        "--force-legacy-write",
+        action="store_true",
+        help="Explicitly allow this legacy main() to write results (not recommended).",
+    )
+    args = parser.parse_args()
+    if not args.force_legacy_write:
+        print(
+            "hybrid_model.py: legacy CLI is disabled to protect frozen results.\n"
+            "Canonical path: bash scripts/run_all.sh\n"
+            "If you intentionally need the old entry point, pass --force-legacy-write.",
+            file=sys.stderr,
+        )
+        sys.exit(2)
     main(args.out_dir)

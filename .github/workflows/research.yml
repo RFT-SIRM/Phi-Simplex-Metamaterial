@@ -13,27 +13,66 @@ permissions:
   contents: read
 
 jobs:
-  tests:
+  base:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    strategy:
-      fail-fast: false
-      matrix:
-        partition: [base, h6]
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
-
       - name: Set up Python
         uses: actions/setup-python@v7
         with:
           python-version: '3.13'
           cache: pip
-
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
+      - name: Run base validation partition
+        run: bash scripts/validate.sh base
 
-      - name: Run ${{ matrix.partition }} validation partition
-        run: bash scripts/validate.sh ${{ matrix.partition }}
+  h6:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+          cache: pip
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+      - name: Run h6 validation partition
+        run: bash scripts/validate.sh h6
+
+  hybrid:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: hybrid/requirements.txt
+      - name: Install hybrid dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r hybrid/requirements.txt
+      - name: Syntax check (Python + shell)
+        working-directory: hybrid
+        run: |
+          python -m compileall -q src scripts tests
+          bash -n scripts/run_all.sh
+      - name: Hybrid unit / regression tests
+        working-directory: hybrid
+        run: python -m pytest -q tests
+      - name: Package integrity audit (incl. SHA-256)
+        working-directory: hybrid
+        run: python scripts/verify_package.py
