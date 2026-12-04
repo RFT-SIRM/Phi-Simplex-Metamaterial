@@ -73,15 +73,14 @@ $$
 
 where
 
-```math
-a_{0,b} = \sum_{i<j} W_{ij}^{(0)} (n_i \cdot n_j - 1)
-```
+<p>
+<i>a</i><sub>0,b</sub> = ∑<sub>i&lt;j</sub> <i>W</i><sub>ij</sub><sup>(0)</sup> (<i>n</i><sub>i</sub> · <i>n</i><sub>j</sub> − 1)
+</p>
 
-```math
-a_{1,b} = \sum_{i<j} W_{ij}^{(1)} (n_i \cdot n_j - 1)
-\qquad
-b_{3,b} = \sum_{j \ge 2} W^{(3)} \det(n_0,n_1,n_j)
-```
+<p>
+<i>a</i><sub>1,b</sub> = ∑<sub>i&lt;j</sub> <i>W</i><sub>ij</sub><sup>(1)</sup> (<i>n</i><sub>i</sub> · <i>n</i><sub>j</sub> − 1)<br>
+<i>b</i><sub>3,b</sub> = ∑<sub>j ≥ 2</sub> <i>W</i><sup>(3)</sup> det(<i>n</i><sub>0</sub>, <i>n</i><sub>1</sub>, <i>n</i><sub>j</sub>)
+</p>
 
 There are no cross-block pair terms in this H⁶ law. The determinant term is the
 orientation-sensitive, chiral invariant; it is not recoverable from pairwise dot products
