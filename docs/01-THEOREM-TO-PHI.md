@@ -28,10 +28,7 @@ For `SG_d(m)`, write `r=d+1`, `phi=theta/2`, and
 For the theorem convention `H⁻=D−A_U`, the arbitrary-axis H⁴ defect is
 
 $$
-\Delta_4 = -16 s^{2}
-\sum_{b=0}^{r^{m-1}-1}
-\sum_{\substack{0 \le i < j \le d \\ (i,j) \neq (0,1)}}
-\bigl(1 - n_{rb+i}\cdot n_{rb+j}\bigr).
+\Delta_4=-16s^2 \sum_{b=0}^{r^{m-1}-1} \sum_{\substack{0\le i<j\le d\\(i,j)\ne(0,1)}} \left(1-n_{rb+i}\cdot n_{rb+j}\right).
 $$
 
 Only pairs of cells within the same level-one block contribute; the first pair `(0,1)`
