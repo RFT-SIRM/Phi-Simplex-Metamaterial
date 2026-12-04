@@ -8,6 +8,13 @@ This package develops the next step from the current `Evgeny-Theorem` results in
 matrix-valued extension of the three-port recursion in `Phi-Genesis`, then assembles a
 finite SG3-core / four-SG2-face oscillator model.
 
+## License and patent status
+
+- **License:** [Business Source License 1.1](LICENSE), Licensor RFT-SIRM. Copying, modification, redistribution and non-production use are permitted. Production use requires a commercial license from the Licensor (Additional Use Grant: None). On the Change Date, 2030-12-04, the Licensed Work converts to GPL-2.0-or-later. The full [`LICENSE`](LICENSE) text contains the binding terms.
+- **Patent status:** no patent application has been filed and no patent has been granted. [`PATENT.md`](PATENT.md) and [`PATENT-STATUS-ADDENDUM.md`](PATENT-STATUS-ADDENDUM.md) are a preliminary invention disclosure and drafting record. They are not a patent, a patent application, a legal opinion, or a determination that the subject matter is patentable.
+- **Authorship and dating:** the mathematical results, models, scripts and figures in this repository are the work of RFT-SIRM. The git history records when each part was published. All rights not granted by the license are reserved.
+- **Scope:** computational model and mathematical bridge only. No fabricated specimen, strength claim or fabrication-ready geometry is claimed.
+
 ## Read this first
 
 1. [`docs/01-THEOREM-TO-PHI.md`](docs/01-THEOREM-TO-PHI.md) — exact source-to-source mathematical map.
