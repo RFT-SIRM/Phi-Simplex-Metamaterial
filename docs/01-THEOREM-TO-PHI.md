@@ -70,15 +70,15 @@ $$
 
 where
 
-$$
-a_{0,b} = \sum_{i<j} W_{ij}^{(0)} (n_i \cdot n_j - 1),
-$$
+```math
+a_{0,b} = \sum_{i<j} W_{ij}^{(0)} (n_i \cdot n_j - 1)
+```
 
-$$
-a_{1,b} = \sum_{i<j} W_{ij}^{(1)} (n_i \cdot n_j - 1),
+```math
+a_{1,b} = \sum_{i<j} W_{ij}^{(1)} (n_i \cdot n_j - 1)
 \qquad
-b_{3,b} = \sum_{j \ge 2} W^{(3)} \det(n_0,n_1,n_j).
-$$
+b_{3,b} = \sum_{j \ge 2} W^{(3)} \det(n_0,n_1,n_j)
+```
 
 There are no cross-block pair terms in this H⁶ law. The determinant term is the
 orientation-sensitive, chiral invariant; it is not recoverable from pairwise dot products
