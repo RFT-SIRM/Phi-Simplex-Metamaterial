@@ -1,7 +1,7 @@
 # Phi-Simplex Metamaterial — theorem-driven research package
 
-**Snapshot:** 2026-12-04  
-**Repository baseline:** `64a03720a7eaf4a3a881b86d76507f07a05fa2b2`  
+**Snapshot:** 2026-12-04
+**Repository baseline:** `64a03720a7eaf4a3a881b86d76507f07a05fa2b2`
 **Research status:** computational model and mathematical bridge; no fabricated specimen or strength claim.
 
 This package develops the next step from the current `Evgeny-Theorem` results into a

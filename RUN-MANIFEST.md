@@ -1,7 +1,7 @@
 # Reproducibility and run manifest
 
-**Prepared:** 2026-12-04  
-**Target repository baseline:** `RFT-SIRM/Phi-Simplex-Metamaterial` commit `64a03720a7eaf4a3a881b86d76507f07a05fa2b2`  
+**Prepared:** 2026-12-04
+**Target repository baseline:** `RFT-SIRM/Phi-Simplex-Metamaterial` commit `64a03720a7eaf4a3a881b86d76507f07a05fa2b2`
 **Research implementation:** independent Python implementation under `src/phi_simplex/`.
 
 ## Exact source snapshots reviewed
