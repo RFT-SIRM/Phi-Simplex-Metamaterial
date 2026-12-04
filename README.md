@@ -48,6 +48,36 @@ finite SG3-core / four-SG2-face oscillator model.
 - The latest theorem's type-L external six-cycle is separately reconstructed and checked
   by exact H⁶ traces for `d=2,3,4`; it is not approximated by the pendant-neighbour model.
 
+## Figures
+
+### Topology of the finite model
+
+![SG3 tetrahedral core + four recursive SG2 face panels](figures/sg3_four_face_panel_topology.png)
+
+*Topology sketch of the SG3-core / four-SG2-face resonator network (not a fabrication-ready geometry).*
+
+### Matrix Schur boundary response
+
+![Matrix-valued boundary response departure from scalar S3 form](figures/matrix_schur_decomposition.png)
+
+*Frobenius residual showing departure of the matrix-valued three-port response from the pure scalar S3 form under different SU(2) link choices.*
+
+### H⁶ theorem coefficients and block types
+
+![H⁶ Fourier coefficients](figures/h6_theorem_coefficients.png)
+
+![H⁶ block type counts](figures/h6_block_type_counts.png)
+
+*Exact H⁶ Fourier coefficients and the distribution of local block types (I / E0 / E1 / G / L) with refinement level.*
+
+### Coupled spectral behaviour
+
+![Coupled spectral sweep](figures/coupled_spectral_sweep.png)
+
+![Extended spectral heatmap](figures/extended_spectral_heatmap.png)
+
+*Lowest generalized eigenvalue and frequency ratio of the coupled SG3-core + four SG2-panel system versus interface spring strength and rotation angle.*
+
 ## Reproduce
 
 Python 3.10+ is recommended.
