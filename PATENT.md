@@ -98,11 +98,11 @@ connection matrices and spectral trace identities.
 For the three-dimensional simplex model, the documented fourth-moment
 defect is
 
-\[
+$$
 \Delta_4 =
 -64\cdot 4^{m-1}
 \sin^2\left(\frac{\theta}{2}\right).
-\]
+$$
 
 This expression concerns the stated non-commuting and commuting
 configurations of the SG3 graph operator.
@@ -133,20 +133,20 @@ The project contains an exact recursive three-corner Schur boundary model.
 
 Its symmetric boundary matrix has the form
 
-\[
+$$
 S_N(\lambda)=
 (a_N-b_N)I_3+b_NJ_3.
-\]
+$$
 
 Its two boundary channels are
 
-\[
+$$
 \lambda_{A_1}=a_N+2b_N,
-\]
+$$
 
-\[
+$$
 \lambda_E=a_N-b_N.
-\]
+$$
 
 The limiting spectral result for the stated two-dimensional graph model
 is formally established in Lean 4.
@@ -169,52 +169,52 @@ mechanical framework and four recursive surface-resonator subsystems.
 
 Let
 
-\[
+$$
 G_m=(V_m,E_m)
-\]
+$$
 
 denote the selected three-dimensional recursive simplex graph.
 
-Each vertex \(a\) carries four real mechanical coordinates:
+Each vertex $a$ carries four real mechanical coordinates:
 
-\[
+$$
 x_a\in\mathbb R^4.
-\]
+$$
 
 These coordinates represent the real form of a two-component complex
 internal state.
 
 For each oriented edge, define
 
-\[
+$$
 U_{ab}\in SU(2),
-\]
+$$
 
 with
 
-\[
+$$
 U_{ba}=U_{ab}^{\dagger}.
-\]
+$$
 
 The real representation is
 
-\[
+$$
 \mathcal R(U)=
 \begin{pmatrix}
 \operatorname{Re}U&-\operatorname{Im}U\\
 \operatorname{Im}U&\operatorname{Re}U
 \end{pmatrix}.
-\]
+$$
 
 For a unitary SU(2) matrix, this representation is orthogonal:
 
-\[
+$$
 \mathcal R(U)^T\mathcal R(U)=I_4.
-\]
+$$
 
 A proposed passive coupling energy is
 
-\[
+$$
 V_{\mathrm{core}}
 =
 \frac{\kappa}{2}
@@ -222,16 +222,16 @@ V_{\mathrm{core}}
 \left\|
 x_a-\mathcal R(U_{ab})x_b
 \right\|^2.
-\]
+$$
 
 Here:
 
-- \(\kappa>0\) is the coupling stiffness;
-- \(x_a,x_b\) are internal mechanical state vectors;
-- \(U_{ab}\) determines the transformation between neighbouring states.
+- $\kappa>0$ is the coupling stiffness;
+- $x_a,x_b$ are internal mechanical state vectors;
+- $U_{ab}$ determines the transformation between neighbouring states.
 
 The corresponding stiffness operator is the real representation
-of the SU(2)-connection graph Laplacian, multiplied by \(\kappa\).
+of the SU(2)-connection graph Laplacian, multiplied by $\kappa$.
 
 The non-commutativity of selected edge transformations is an essential
 design variable.
@@ -248,47 +248,47 @@ three-port boundary operator.
 
 For a symmetric face subsystem, the effective operator is written
 
-\[
+$$
 S_f(\lambda)=
 (a_f(\lambda)-b_f(\lambda))I_3+
 b_f(\lambda)J_3.
-\]
+$$
 
 The constant boundary channel and the zero-sum boundary channel are
 
-\[
+$$
 A_1:\quad a_f+2b_f,
-\]
+$$
 
-\[
+$$
 E:\quad a_f-b_f.
-\]
+$$
 
 The spectral dependence of the surface subsystem is described by the
 Schur recursion of Phi-Genesis.
 
 For the existing mathematical recurrence, define
 
-\[
+$$
 c_n=2a_n+\lambda-b_n.
-\]
+$$
 
 The update is
 
-\[
+$$
 a_{n+1}
 =
 a_n-
 \frac{2b_n^2(c_n+b_n)}
 {c_n(c_n+3b_n)},
-\]
+$$
 
-\[
+$$
 b_{n+1}
 =
 -\frac{b_n^2(c_n-b_n)}
 {c_n(c_n+3b_n)}.
-\]
+$$
 
 This recurrence is a design kernel for the surface subsystem.
 
@@ -300,40 +300,40 @@ independently.
 
 The proposed system contains four volume-to-surface interfaces.
 
-For a face \(f\), let
+For a face $f$, let
 
-\[
+$$
 q_f\in\mathbb R^{12}
-\]
+$$
 
 collect the four-component states of its three boundary vertices.
 
 Let
 
-\[
+$$
 s_f\in\mathbb R^3
-\]
+$$
 
 represent the three surface boundary coordinates.
 
 A general interface map is
 
-\[
+$$
 P_f\in\mathbb R^{3\times12}.
-\]
+$$
 
 A proposed coupling energy is
 
-\[
+$$
 V_{\mathrm{interface},f}
 =
 \frac12
 (s_f-P_fq_f)^T
 C_f
 (s_f-P_fq_f),
-\]
+$$
 
-where \(C_f\) is a positive-semidefinite interface stiffness matrix.
+where $C_f$ is a positive-semidefinite interface stiffness matrix.
 
 The precise interface maps, coupling coefficients and mechanical
 implementations are design variables. Their final values have not yet
@@ -345,41 +345,41 @@ This interface is a central subject of the new research project.
 
 ## 6. Combined dynamic model
 
-Let \(z\) collect all internal and surface mechanical coordinates.
+Let $z$ collect all internal and surface mechanical coordinates.
 
 The proposed conservative dynamic system is
 
-\[
+$$
 M\ddot z+Kz=0,
-\]
+$$
 
 where
 
-\[
+$$
 K=
 K_{\mathrm{core}}+
 K_{\mathrm{surface}}+
 K_{\mathrm{interface}}.
-\]
+$$
 
 The mass matrix must be positive definite:
 
-\[
+$$
 M=M^T>0.
-\]
+$$
 
 For a stable passive realization, the complete stiffness matrix must
 satisfy
 
-\[
+$$
 K=K^T\geq0.
-\]
+$$
 
 The generalized eigenvalue problem is
 
-\[
+$$
 K v_j=\omega_j^2 Mv_j.
-\]
+$$
 
 The eigenfrequencies of the combined structure are therefore determined
 by the assembled volume-and-surface architecture.
@@ -392,11 +392,11 @@ surface resonators provide independent design parameters.
 ## 7. Initial mathematical prediction for the uncoupled volume subsystem
 
 For the isolated internal SG3 subsystem, assume identical vertex masses
-\(M_0\) and coupling stiffness \(\kappa\).
+$M_0$ and coupling stiffness $\kappa$.
 
 The predicted eighth-frequency-moment difference is
 
-\[
+$$
 \boxed{
 \Delta\sum_j\omega_j^8
 =
@@ -405,7 +405,7 @@ The predicted eighth-frequency-moment difference is
 4^{m-1}
 \sin^2\left(\frac{\theta}{2}\right)
 }
-\]
+$$
 
 under the stated operator conventions and with the real four-component
 representation.

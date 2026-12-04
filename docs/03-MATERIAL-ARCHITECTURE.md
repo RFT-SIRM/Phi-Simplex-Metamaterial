@@ -4,9 +4,9 @@
 
 The finite model contains:
 1. One three-dimensional SG3 tetrahedral core, using the theorem's
-   \(K_c=D-A_U\) operator.
+   $K_c=D-A_U$ operator.
 2. Four triangular SG2 face panels, one on each tetrahedral face, each using the
-   Phi-derived signless SU(2) lift \(K_f=D+A_U\).
+   Phi-derived signless SU(2) lift $K_f=D+A_U$.
 3. Three-port interfaces connecting each face panel's three outer corners to the
    corresponding three core face vertices.
 
@@ -24,34 +24,42 @@ edge-midpoint vertices in this current three-port embodiment.
 ## 3.2 Energy and dynamic system
 
 For a core edge, the connection energy is
-\[
+
+$$
 V_c=\frac12\sum_{(u,v)\in E_c}\|x_u-U_{uv}x_v\|^2.
-\]
-Its stiffness operator is \(D-A_U\).
+$$
+
+Its stiffness operator is $D-A_U$.
 
 For a face-panel edge, the signless energy is
-\[
+
+$$
 V_f=\frac12\sum_{(u,v)\in E_f}\|y_u+U_{uv}y_v\|^2.
-\]
-Its stiffness operator is \(D+A_U\).
+$$
+
+Its stiffness operator is $D+A_U$.
 
 For each face port `p`, use the identity-coordinate interface spring
-\[
+
+$$
 V_{\mathrm{int}}=\frac{\eta}{2}
 \sum_{f=0}^3\sum_{p\in f}\|x_{c(f,p)}-y_{f,p}\|^2,
 \qquad \eta>0.
-\]
+$$
 
 The assembled conservative system is
-\[
+
+$$
 M\ddot z+Kz=0,\qquad
 K=K_c\oplus K_{f_0}\oplus\cdots\oplus K_{f_3}+K_{\mathrm{int}}.
-\]
-With positive masses and \(\eta>0\), every term is a sum of squares, so \(K\) is
+$$
+
+With positive masses and $\eta>0$, every term is a sum of squares, so $K$ is
 positive semidefinite by construction. The generalized eigenvalues satisfy
-\[
+
+$$
 Kv_j=\omega_j^2 Mv_j.
-\]
+$$
 
 The current sweep uses unit dimensionless masses and dimensionless `eta`; there is no
 mapping to SI units or a specific constituent material.
@@ -70,7 +78,7 @@ At `surf_m=2`, the system has 280 real DOF; at `surf_m=3`, 712 real DOF.
 
 ## 3.4 Sweep results
 
-At \(\theta=1.1\) rad, unit masses, `core_m=1`, the minimum generalized eigenvalue
+At $\theta=1.1$ rad, unit masses, `core_m=1`, the minimum generalized eigenvalue
 was swept over `surf_m = 1,2,3` and `eta = 0.05,0.1,0.2,0.5,1.0`. Every row
 compares the noncommuting XYZ case with the commuting common-Z control on the **same**
 graph and with the same interface coefficient.
@@ -170,13 +178,13 @@ optimizer, so no performance gain from it is claimed.
 For completeness, the isolated-core real four-coordinate stiffness has an exact
 frequency-moment consequence of the theorem's SG3 H⁴ law:
 
-\[
+$$
 \Delta\sum_j\omega_j^8
 =-128\left(\frac{\kappa}{M_0}\right)^4
 4^{m-1}\sin^2\left(\frac{\theta}{2}\right).
-\]
+$$
 
-This follows from \(\operatorname{Tr}(\mathcal R(H)^4)=2\operatorname{Tr}(H^4)\)
-and \(\omega_j^2\) being the eigenvalues of \((\kappa/M_0)\mathcal R(H)\). It is
+This follows from $\operatorname{Tr}(\mathcal R(H)^4)=2\operatorname{Tr}(H^4)$
+and $\omega_j^2$ being the eigenvalues of $(\kappa/M_0)\mathcal R(H)$. It is
 not an independent H⁸ theorem and it does not describe the four-panel coupled
 system; adding face panels and interface springs changes the moment.

@@ -27,32 +27,33 @@ For `SG_d(m)`, write `r=d+1`, `phi=theta/2`, and
 
 For the theorem convention `H⁻=D−A_U`, the arbitrary-axis H⁴ defect is
 
-\[
+$$
 \Delta_4=-16s^2
 \sum_{b=0}^{r^{m-1}-1}
 \sum_{\substack{0\le i<j\le d\\(i,j)\ne(0,1)}}
 \left(1-n_{rb+i}\cdot n_{rb+j}\right).
-\]
+$$
 
 Only pairs of cells within the same level-one block contribute; the first pair `(0,1)`
 is excluded. The pair-holonomy identity is
-\[
+
+$$
 \operatorname{Tr}(U_nU_m^\dagger)
 =2\cos^2\phi+2\sin^2\phi(n\cdot m).
-\]
+$$
 
 For the XYZ assignment `X,Y,Z` by `k mod 3`, this gives
 
-\[
+$$
 \Delta_4=-16(N_{\mathrm{diff}}(d)-1)(d+1)^{m-1}s^2.
-\]
+$$
 
 Here `N_diff(d)` is the number of pairs `0<=i<j<=d` of cells in one level-one block whose axes differ under the `k mod 3` assignment. It includes the pair `(0,1)`, which the `-1` then removes. Thus `N_diff(2)=3` and `N_diff(3)=5`.
 
 
 In particular:
-- `d=2`: \(\Delta_4=-32\cdot3^{m-1}s^2\);
-- `d=3`: \(\Delta_4=-64\cdot4^{m-1}s^2\).
+- `d=2`: $\Delta_4=-32\cdot3^{m-1}s^2$;
+- `d=3`: $\Delta_4=-64\cdot4^{m-1}s^2$.
 
 The independent exact implementation in this package matches the block sum at nine rational
 angle nodes for `d=2,3`, levels `m=1,2,3`, using non-orthogonal rational axes. This is a
@@ -64,29 +65,31 @@ counting modules have narrower proof scopes.
 
 For arbitrary axes, the theorem records
 
-\[
+$$
 \Delta_6=\sum_b
 \left(2a_{0,b}s^2+4a_{1,b}cs^2-4b_{3,b}s^3\right),
 \qquad c=\cos\phi,
-\]
+$$
 
 where
-\[
+
+$$
 a_{0,b}=\sum_{i<j}W^{(0)}_{ij}(n_i\cdot n_j-1),
-\]
-\[
+$$
+
+$$
 a_{1,b}=\sum_{i<j}W^{(1)}_{ij}(n_i\cdot n_j-1),
 \quad
 b_{3,b}=\sum_{j\ge2}W^{(3)}\det(n_0,n_1,n_j).
-\]
+$$
 
 There are no cross-block pair terms in this H⁶ law. The determinant term is the
 orientation-sensitive, chiral invariant; it is not recoverable from pairwise dot products
 alone.
 
 Each level-one block has one of five types, determined by
-\((\deg v_0,\deg v_1,c_6)\), where `c6` counts external simple six-cycles through the
-designated path \(v_0-m_{01}-v_1\):
+$(\deg v_0,\deg v_1,c_6)$, where `c6` counts external simple six-cycles through the
+designated path $v_0-m_{01}-v_1$:
 
 | Type | Graph-theoretic datum | Meaning |
 |---|---|---|
@@ -98,25 +101,29 @@ designated path \(v_0-m_{01}-v_1\):
 
 The difference between G and L is topological, not an arbitrary fitting label. Type L has
 one six-cycle that traverses the two designated rotations, with contribution represented
-by the additional `−12` in \(W^{(0)}_{01}\).
+by the additional `−12` in $W^{(0)}_{01}$.
 
 ### Mirror reversal isolates the H⁶ chiral invariant
 
 The H⁴ block law depends only on pairwise dot products, so it is invariant under
 any orthogonal transformation of all axes, including an improper mirror. The H⁶
 law contains the additional scalar triple product
-\(\det(n_0,n_1,n_j)\). Under the mirror
-\((x,y,z)\mapsto(-x,y,z)\), all dot products are unchanged and every triple
+$\det(n_0,n_1,n_j)$. Under the mirror
+$(x,y,z)\mapsto(-x,y,z)$, all dot products are unchanged and every triple
 product changes sign. Exact 13-node trace fits confirm, for SG2 `d=2,m=3` and
 SG3 `d=3,m=2`, that
-\[
+
+$$
 (a_0,a_1,b_3)\longmapsto(a_0,a_1,-b_3).
-\]
+$$
+
 Consequently the difference between the two handed configurations is
-\[
+
+$$
 \Delta_6(n)-\Delta_6(n_{\mathrm{mirror}})
 =-8b_3\sin^3(\theta/2).
-\]
+$$
+
 This gives a precise handedness control variable absent from H⁴. It is a
 spectral invariant, not yet a measured mechanical performance advantage.
 
@@ -127,7 +134,7 @@ pendant neighbours to that corner, giving each pendant a diagonal degree entry `
 and an identity connection to the corner. The corner's own degree is thereby raised from
 `d` to `2d`. The #37 result separates:
 1. the change in the diagonal degree term; and
-2. the remaining closed two-step excursions \(v\to w\to v\) through the neighbouring
+2. the remaining closed two-step excursions $v\to w\to v$ through the neighbouring
    block.
 
 A pendant-only replacement does **not** model type L: its external six-cycle must be
@@ -150,25 +157,32 @@ or an all-dimensions formal proof. The extended independent exact checks cover S
 ## 1.4 What Phi-Genesis contributes
 
 The current `Phi-Genesis` operator is the SG2 signless graph Laplacian
-\[
+
+$$
 Q_N=D_N+A_N.
-\]
-Its local-face signed version is vertex-gauge conjugate to \(Q_N\), so it has the same
+$$
+
+Its local-face signed version is vertex-gauge conjugate to $Q_N$, so it has the same
 spectrum. Its three-corner Schur response is S3-invariant and has scalar entries
-\[
+
+$$
 S_N(\lambda)=(a_N-b_N)I_3+b_NJ_3,
-\]
-with boundary channels \(A_1=a_N+2b_N\) and \(E=a_N-b_N\).
+$$
+
+with boundary channels $A_1=a_N+2b_N$ and $E=a_N-b_N$.
 
 The current scalar recursion starts from
-\[
+
+$$
 a_0=2-\lambda,\quad b_0=1,\quad c=2a+\lambda-b
-\]
+$$
+
 and updates
-\[
+
+$$
 a'=a-\frac{2b^2(c+b)}{c(c+3b)},\qquad
 b'=-\frac{b^2(c-b)}{c(c+3b)}.
-\]
+$$
 
 This is exactly the zero-connection specialization of the matrix-valued recursion below.
 It is not valid to assume that the same two scalar coefficients describe a non-Abelian
@@ -176,20 +190,22 @@ connection.
 
 ## 1.5 Correct projection: matrix-valued three-port Schur response
 
-At each SG2 vertex replace the scalar state by \(\mathbb C^2\). For each edge use an SU(2)
-link \(U_{uv}\), with \(U_{vu}=U_{uv}^\dagger\), and form Phi's signless connection lift
-\[
-Q_N^+(U)=D_N\otimes I_2+A_U.
-\]
+At each SG2 vertex replace the scalar state by $\mathbb C^2$. For each edge use an SU(2)
+link $U_{uv}$, with $U_{vu}=U_{uv}^\dagger$, and form Phi's signless connection lift
 
-For boundary vertices \(B\) (three corners) and internal vertices \(I\), define
-\[
+$$
+Q_N^+(U)=D_N\otimes I_2+A_U.
+$$
+
+For boundary vertices $B$ (three corners) and internal vertices $I$, define
+
+$$
 S_N^U(\lambda)=
 Q^+_{BB}-\lambda I_6-
 Q^+_{BI}(Q^+_{II}-\lambda I)^{-1}Q^+_{IB}.
-\]
+$$
 
-This is a \(6\times6\) matrix, or a \(3\times3\) matrix of \(2\times2\) blocks. It is
+This is a $6\times6$ matrix, or a $3\times3$ matrix of $2\times2$ blocks. It is
 Hermitian wherever the eliminated block is invertible. Under independent SU(2) changes of
 basis at the three boundary ports, it transforms by block-diagonal unitary conjugation.
 The two scalar parameters `a,b` are recovered only when all links are the identity and
@@ -199,17 +215,21 @@ the full S3 boundary symmetry is present.
 
 SG2 level `m+1` is three copies of level `m`, glued pairwise at their corners. The child
 port maps are
-\[
+
+$$
 (0,1,2)\mapsto(0,3,4),\quad
 (0,1,2)\mapsto(3,1,5),\quad
 (0,1,2)\mapsto(4,5,2),
-\]
+$$
+
 where parent ports `0,1,2` are outer corners and `3,4,5` are the shared midpoints.
 
 Let `P` duplicate parent coordinates into the three child boundary spaces. Assemble
-\[
+
+$$
 A=P^\dagger\operatorname{diag}(S_0,S_1,S_2)P.
-\]
+$$
+
 Each midpoint has appeared in two child matrices, each of which already contains the
 shift `−lambda I₂`. Restore one copy by adding `+lambda I₂` to the three midpoint
 diagonal blocks, then eliminate those six complex midpoint coordinates by a Schur
@@ -223,30 +243,32 @@ classification contains type-L external cycles) for:
 - XYZ and rational non-orthogonal SU(2) axes;
 - `lambda=0.137`.
 
-The maximum Frobenius residual over these checks is \(5.44\times10^{-16}\). At zero
+The maximum Frobenius residual over these checks is $5.44\times10^{-16}$. At zero
 connection the matrix recursion reduces to Phi-Genesis's scalar `a,b` recurrence with
-maximum residual \(6.21\times10^{-17}\). A separate local-gauge test applies a
+maximum residual $6.21\times10^{-17}$. A separate local-gauge test applies a
 different SU(2) basis rotation at every graph vertex and verifies
-\(S(GHG^*)=G_BS(H)G_B^*\) at levels 1–3; the largest Schur covariance residual is
-\(6.46\times10^{-16}\), and the full spectrum is invariant to \(2.20\times10^{-14}\).
+$S(GHG^*)=G_BS(H)G_B^*$ at levels 1–3; the largest Schur covariance residual is
+$6.46\times10^{-16}$, and the full spectrum is invariant to $2.20\times10^{-14}$.
 
 ## 1.6 Exact sign-convention bridge for the face modules
 
-The theorem's H⁶ operator is \(H^-=D-A_U\), while Phi's signless operator lift is
-\(Q^+=D+A_U\). They must not be silently identified.
+The theorem's H⁶ operator is $H^-=D-A_U$, while Phi's signless operator lift is
+$Q^+=D+A_U$. They must not be silently identified.
 
 For the SG2 (`d=2`) model-one face operator, exact rational trace calculations at 13
 angle nodes show that the tested H⁶ defect transforms as
-\[
+
+$$
 (a_0,a_1,b_3)_{Q^+}=(a_0,-a_1,-b_3)_{H^-}.
-\]
+$$
+
 This was independently checked for levels `m=1,2,3` with:
 - the XYZ axis pattern; and
 - a rational non-orthogonal axis assignment.
 
 The result is recorded as a finite verified sign map, not as an all-level theorem.
 For SG3 (`d=3`) this simple sign map does not hold: the direct level-one coefficients
-already differ in their \(a_0\) term. Therefore the volume core retains the theorem's
+already differ in their $a_0$ term. Therefore the volume core retains the theorem's
 `D−A_U` convention; the four Phi-derived triangular face modules use `D+A_U`.
 
 ## 1.7 Eighth-frequency-moment lift for the isolated SG3 core
@@ -257,35 +279,35 @@ separate H⁸ trace theorem.
 
 For a complex matrix `A`, define its realification
 
-\[
+$$
 \mathcal R(A)=
 \begin{pmatrix}
 \operatorname{Re} A&-\operatorname{Im} A\\
 \operatorname{Im} A&\operatorname{Re} A
 \end{pmatrix}.
-\]
+$$
 
 Realification is an algebra homomorphism and
-\(\operatorname{Tr}(\mathcal R(A)^p)=2\operatorname{Re}\operatorname{Tr}(A^p)\).
-For the Hermitian connection Laplacian \(H^-=D-A_U\), the trace is real. If the
-isolated core stiffness is \(K=\kappa\mathcal R(H^-)\) and its mass matrix is
-\(M=M_0 I\), then the generalized eigenvalues are \(\omega_j^2\), and
+$\operatorname{Tr}(\mathcal R(A)^p)=2\operatorname{Re}\operatorname{Tr}(A^p)$.
+For the Hermitian connection Laplacian $H^-=D-A_U$, the trace is real. If the
+isolated core stiffness is $K=\kappa\mathcal R(H^-)$ and its mass matrix is
+$M=M_0 I$, then the generalized eigenvalues are $\omega_j^2$, and
 
-\[
+$$
 \sum_j\omega_j^8
 =\operatorname{Tr}\left((M^{-1}K)^4\right)
 =2\left(\frac{\kappa}{M_0}\right)^4\operatorname{Tr}((H^-)^4).
-\]
+$$
 
 The SG3 model-one H⁴ identity gives
 
-\[
+$$
 \boxed{
 \Delta\sum_j\omega_j^8
 =-128\left(\frac{\kappa}{M_0}\right)^4
 4^{m-1}\sin^2\left(\frac{\theta}{2}\right)
 }.
-\]
+$$
 
 This is an exact algebraic consequence of (i) the realification trace identity,
 (ii) the mass/stiffness scaling above, and (iii) the upstream SG3 H⁴ formula. The

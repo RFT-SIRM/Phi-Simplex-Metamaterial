@@ -43,8 +43,8 @@ and reproducibility boundary are recorded in `RUN-MANIFEST.md`.
 
 The isolated-SG3 eighth-frequency-moment formula already written in the original
 `PATENT.md` is a derived consequence of the SG3 H⁴ trace defect and the realification
-identity. It follows from \(\operatorname{Tr}(\mathcal R(H)^4)=2\operatorname{Tr}(H^4)\)
-and the mass/stiffness scaling \(K=\kappa\mathcal R(H)\), \(M=M_0I\). It is not
+identity. It follows from $\operatorname{Tr}(\mathcal R(H)^4)=2\operatorname{Tr}(H^4)$
+and the mass/stiffness scaling $K=\kappa\mathcal R(H)$, $M=M_0I$. It is not
 being represented as a separately proved H⁸ theorem. It applies only to the isolated
 SG3 core; the coupled SG3/four-panel matrix requires its own fourth stiffness-moment
 calculation. The theorem's all-level SG3 H⁴ proof boundary is unchanged: written

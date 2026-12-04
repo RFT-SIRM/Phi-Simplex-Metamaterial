@@ -11,11 +11,11 @@
   is not mixed into the present model.
 
 ### Theorem versus Phi sign convention
-- Theorem: \(H^-=D-A_U\).
-- Phi: \(Q^+=D+A_U\).
-- Face H⁶ sign map: \(a_0\) invariant, \(a_1,b_3\) reverse, but only the checked SG2
+- Theorem: $H^-=D-A_U$.
+- Phi: $Q^+=D+A_U$.
+- Face H⁶ sign map: $a_0$ invariant, $a_1,b_3$ reverse, but only the checked SG2
   finite cases are claimed.
-- SG3 core remains \(D-A_U\).
+- SG3 core remains $D-A_U$.
 
 ### Numerical trace certificate versus formal proof
 A finite rational certificate at 9 or 13 nodes proves the corresponding trigonometric
@@ -33,17 +33,19 @@ rational values of `tan(phi/2)` for:
 All residuals are exactly zero as Fractions.
 
 For XYZ axes, the resulting closed forms are:
-\[
+
+$$
 \Delta_4^{(d=2)}=-32\cdot3^{m-1}\sin^2(\theta/2),
-\]
-\[
+$$
+
+$$
 \Delta_4^{(d=3)}=-64\cdot4^{m-1}\sin^2(\theta/2).
-\]
+$$
 
 ## 2.3 Exact H⁶ verification in this package
 
-The direct exact \(Tr(H^6)\) was compared with:
-1. a Fourier basis \(2a_0s^2+4a_1cs^2-4b_3s^3\);
+The direct exact $Tr(H^6)$ was compared with:
+1. a Fourier basis $2a_0s^2+4a_1cs^2-4b_3s^3$;
 2. the theorem's type-dependent block weights; and
 3. for SG2 only, the Phi signless `D+A_U` sign map.
 
@@ -84,7 +86,7 @@ The scalar limit:
 The connection matrices are SU(2), and the assembled operators are Hermitian. The
 finite spectra in the sweep have adjacent doublets consistent with the pseudoreal
 fundamental representation of SU(2). The maximum pair splitting in the reported sweep
-is on the order of \(10^{-14}\) to \(10^{-13}\), i.e. numerical eigensolver precision
+is on the order of $10^{-14}$ to $10^{-13}$, i.e. numerical eigensolver precision
 relative to the unit-scale matrix entries.
 
 This is a numerical symmetry check of the chosen finite matrices, not a separate
